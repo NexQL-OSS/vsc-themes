@@ -1,8 +1,9 @@
 ---
 import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import SiteHeader from "../../components/SiteHeader.astro";
-import SiteFooter from "../../components/SiteFooter.astro";
+import Chrome from "../../canvas/Chrome.js";
+import "../../styles/nexql-web.css";
+import "../../canvas/canvas.css";
 import Editor from "../../components/Editor.astro";
 import InstallSteps from "../../components/InstallSteps.astro";
 import { FAMILY_NOTES, PALETTE_GROUPS, THEMES, THEME_COUNT, dataHref, neighbours, pairOf, themeHref, type Theme } from "../../data/themes";
@@ -36,7 +37,7 @@ const jsonLd = [
 ---
 
 <BaseLayout title={title} description={description} jsonLd={jsonLd}>
-  <SiteHeader />
+  <Chrome client:load site="themes" />
 
   <main id="main" tabindex="-1">
     <section class="head wrap">
@@ -134,7 +135,7 @@ const jsonLd = [
     </section>
   </main>
 
-  <SiteFooter />
+  <Chrome client:visible site="themes" part="footer" />
 </BaseLayout>
 
 <style>

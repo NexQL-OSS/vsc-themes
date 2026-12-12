@@ -3,7 +3,7 @@
  * Prepares the marketing site (site/, an Astro project) from the theme build outputs:
  *   - writes themes/manifest.json (the public data contract fetched by nexql.astrx.dev)
  *   - copies themes/*.json + manifest.json into site/public/themes/ (served at /themes/<file>.json)
- *   - copies the logo into site/public/assets/
+ *   - copies the logo and the NexQL family mark into site/public/assets/
  *   - writes site/src/data/generated/themes.json: one parseThemeSummary() result per theme,
  *     which the Astro pages read at build time so they render with real colours.
  *
@@ -61,6 +61,8 @@ cpSync(join(THEMES_DIR, "manifest.json"), join(PUBLIC_THEMES, "manifest.json"));
 
 mkdirSync(PUBLIC_ASSETS, { recursive: true });
 cpSync(join(ROOT, "nexql-theme-logo.png"), join(PUBLIC_ASSETS, "logo.png"));
+// The NexQL family mark used by the shared header and footer (site/src/canvas).
+cpSync(join(SITE_DIR, "nexql-mark.png"), join(PUBLIC_ASSETS, "nexql-mark.png"));
 
 mkdirSync(GENERATED_DIR, { recursive: true });
 writeFileSync(join(GENERATED_DIR, "themes.json"), `${JSON.stringify(summaries)}\n`);

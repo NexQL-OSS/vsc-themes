@@ -36,10 +36,10 @@ Consequences:
 
 ## Marketing site (`site/`)
 
-Astro 7, static, no client framework. Dev: `npm --prefix site run dev` (port 4322). Build: `npm --prefix site run build` → `site/dist`.
+Astro 7, static. Preact renders the pages built from the shared NexQL design canvas (`site/src/canvas`, see its README) and hydrates their demos; everything else is plain Astro. Dev: `npm --prefix site run dev` (port 4322). Build: `npm --prefix site run build` → `site/dist`.
 
 - `scripts/build-site.mjs` (run by the site's `prebuild`/`predev`) writes `themes/manifest.json`, copies `themes/*.json` into `site/public/themes/` (served at `/themes/<file>.json`, CORS `*`; `nexql.astrx.dev` fetches these cross-origin, so keep the URLs), and writes `site/src/data/generated/themes.json` with `parseThemeSummary` results. All three are gitignored. It **fails the build** if the theme count differs between `DIRECTIONS`, `package.json` `contributes.themes` and `themes/`.
-- Pages: `/` (gallery, families, syntax, install; the live "Preview a theme" repaint is opt-in) and `/themes/<id>/` per theme. A new family needs an entry in `FAMILY_ORDER` in `site/src/data/themes.ts` or the build throws.
+- Pages: `/` (hero repaint, families, syntax, install), `/gallery` (every theme, filters, preview drawer) and `/themes/<id>/` per theme. `/` and `/gallery` get their colours from `src/data/canvas-themes.ts`, built from the generated theme data. A new family needs an entry in `FAMILY_ORDER` in `site/src/data/themes.ts` or the build throws.
 - `site/src/styles/brand.css` is a vendored copy of `mcp/site/src/styles/theme.css`. Do not edit it; run `npm --prefix site run sync-brand` to refresh it. Site-specific styles go in `site.css` or scoped `<style>` blocks.
 - Deploy: Vercel via `vercel.json` (output `site/dist`). `site/**` is excluded from the .vsix by `.vscodeignore`.
 
