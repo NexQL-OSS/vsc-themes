@@ -92,13 +92,13 @@ scripts/validate-themes.mjs   structure + WCAG contrast checks
 
 ## Website
 
-The marketing site (<https://nexql-themes.astrx.dev>) is an Astro project in `site/`. It renders every theme statically from the built `themes/*.json`, and serves those files at `/themes/<file>.json` (with `Access-Control-Allow-Origin: *`) for other NexQL sites.
+The themes site lives in the NexQL website repo (NexQL-OSS/Website) at <https://nexql.astrx.dev/themes>, with the gallery at `/themes/gallery` and the theme files at `/themes/<file>.json` (`Access-Control-Allow-Origin: *`). `nexql-themes.astrx.dev` redirects there.
+
+After a theme change, refresh the website's copy from a checkout next to this one:
 
 ```bash
-npm run compile                 # themes must be built first
-npm --prefix site install
-npm --prefix site run dev       # http://localhost:4322 (copies themes into site/public, refreshes the brand CSS)
-npm --prefix site run build     # site/dist
+npm run compile                          # here: build and validate the themes
+cd ../Website && npm run sync:themes     # copies themes/*.json and rebuilds the summaries
 ```
 
-`site/scripts/sync-brand.mjs` refreshes `site/src/styles/brand.css` from the sibling `mcp` checkout when it is present; the committed copy is what deploys.
+The sync imports `src/directions/index.mjs` (DIRECTIONS) and `src/site/parse-theme-summary.mjs` from this repo, so keep their exports stable.
