@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://nexql-themes.astrx.dev/">Preview NexQL Themes live</a></strong>
+  <strong><a href="https://nexql.astrx.dev/themes">Preview NexQL Themes live</a></strong>
   <strong><a href="https://nexql.astrx.dev/">••• NexQL DB Extension for VS Code</a></strong>
 </p>
 
@@ -92,7 +92,7 @@ scripts/validate-themes.mjs   structure + WCAG contrast checks
 
 ## Website
 
-The themes site lives in the NexQL website repo (NexQL-OSS/Website) at <https://nexql.astrx.dev/themes>, with the gallery at `/themes/gallery` and the theme files at `/themes/<file>.json` (`Access-Control-Allow-Origin: *`). `nexql-themes.astrx.dev` redirects there.
+The themes site lives in the NexQL website repo (NexQL-OSS/Website) at <https://nexql.astrx.dev/themes>, with the gallery at `/themes/gallery` and the theme files at `/themes/<file>.json` (`Access-Control-Allow-Origin: *`). the old `nexql-themes.astrx.dev` host redirects there.
 
 After a theme change, refresh the website's copy from a checkout next to this one:
 
