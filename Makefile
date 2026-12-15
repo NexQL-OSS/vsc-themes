@@ -121,4 +121,4 @@ git-tag:
 	git commit -m "Bump version to $$VERSION"; \
 	git push origin HEAD; \
 	echo "Version $$VERSION committed and pushed."; \
-	echo "Merge to dev-asterix/main to publish (CI creates tag v$$VERSION on upstream)."
+	echo "Merge to NexQL-OSS/vsc-themes main to publish (CI creates tag v$$VERSION)."
