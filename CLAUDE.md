@@ -40,6 +40,6 @@ The themes site lives in NexQL-OSS/Website (`/themes` on nexql.astrx.dev; `nexql
 
 ## Conventions
 
-- ESM only (`.mjs`), JSDoc type annotations in the extension toolchain (repo root, `src/`, `scripts/`) — no TypeScript there. Inside `site/` (the Astro project) TypeScript in `.astro`/`.ts` is fine.
+- ESM only (`.mjs`), JSDoc type annotations in the extension toolchain (repo root, `src/`, `scripts/`) — no TypeScript there. There is no `site/` or Astro project here any more; it moved to the website repo.
 - Commit straight to `main` (solo repo, no PR flow).
 - Release is manual and loosely tracked — bump `package.json` version and prepend a `CHANGELOG.md` entry when it matters. (Note: `package.json` version and CHANGELOG headings have drifted historically; don't assume they match.)

@@ -4,6 +4,10 @@ All notable changes to NexQL Themes are documented in this file.
 
 ## Unreleased
 
+- The themes website moved to the NexQL website repo (NexQL-OSS/website): it is served at `nexql.astrx.dev/themes` and the old `nexql-themes.astrx.dev` host redirects there. This repo no longer builds or deploys a site; the website's `npm run sync:themes` reads `themes/*.json`, `DIRECTIONS` and `src/site/parse-theme-summary.mjs` from here, so those exports stay stable.
+- Links now point at the NexQL-OSS organisation (repository URL and release hint) and at the unified `nexql.astrx.dev` site instead of the old `nexql-mcp` and `nexql-themes` hosts.
+- Docs: `CLAUDE.md` and the README architecture section no longer describe the removed Astro `site/` project or "11 hand-authored themes" (all 39 themes are generated from `src/directions/`).
+- Added `docs/contrast-report.md` and the `scripts/contrast-report.mjs` generator: the lowest WCAG contrast per theme among editor text, comments, selection, errors and the three `nexql.mode.*` colours. Report only; no colour changed.
 - Every theme now emits the NexQL extension brand colors, derived from its own palette: `nexql.accent`, `nexql.accentForeground`, `nexql.ribbon.{blue,indigo,purple,magenta,orange,amber}`, `nexql.mode.{read,write,admin}`, `postgres.envProd`, `postgres.envStaging`, `postgres.envDev`. Accent and mode colors are validated against the editor background (WCAG AA).
 
 ## 0.1.0
