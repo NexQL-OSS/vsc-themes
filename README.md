@@ -83,16 +83,19 @@ Press **F5** → **Launch NexQL Theme Extension**, then `Preferences: Color Them
 ## Architecture
 
 ```
-src/static-themes.mjs         theme registry (11 hand-authored themes)
+src/directions/               the 39 theme specs (one DirectionSpec each); the generator writes themes/*.json from them
+src/static-themes.mjs         registry for hand-authored themes (currently empty)
+src/site/parse-theme-summary.mjs  summary parser the website's sync imports
 src/preview-workbench.mjs     workbench color builder
 src/preview-tokens.mjs        SQL-first token rules
 scripts/generate-previews.mjs compile + package.json contributes.themes
 scripts/validate-themes.mjs   structure + WCAG contrast checks
+scripts/contrast-report.mjs   writes docs/contrast-report.md (report only)
 ```
 
 ## Website
 
-The themes site lives in the NexQL website repo (NexQL-OSS/Website) at <https://nexql.astrx.dev/themes>, with the gallery at `/themes/gallery` and the theme files at `/themes/<file>.json` (`Access-Control-Allow-Origin: *`). the old `nexql-themes.astrx.dev` host redirects there.
+The themes site lives in the NexQL website repo (NexQL-OSS/Website) at <https://nexql.astrx.dev/themes>, with the gallery at `/themes/gallery` and the theme files at `/themes/<file>.json` (`Access-Control-Allow-Origin: *`). The old `nexql-themes.astrx.dev` host redirects there.
 
 After a theme change, refresh the website's copy from a checkout next to this one:
 
