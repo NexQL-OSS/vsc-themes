@@ -1872,7 +1872,7 @@ export const DIRECTIONS = [
       "deleted": "#C2187E"
     },
     "syntax": {
-      "comment": "#908DA5",
+      "comment": "#8C89A1",
       "keyword": "#5456AE",
       "keywordJoin": "#5456AE",
       "function": "#0B61D6",
@@ -2367,6 +2367,7 @@ export const DIRECTIONS = [
       "charts.purple": "#386290",
       "charts.red": "#A84B3A",
       "charts.yellow": "#8A6220",
+      "chat.slashCommandForeground": "#9E4E33",
       "checkbox.background": "#FFFFFF",
       "checkbox.border": "#D9D5CC",
       "checkbox.foreground": "#1A1917",
@@ -3326,6 +3327,7 @@ export const DIRECTIONS = [
       "charts.purple": "#6BB3E8",
       "charts.red": "#E87088",
       "charts.yellow": "#D9A032",
+      "chat.slashCommandForeground": "#5E9AC9",
       "checkbox.background": "#162433",
       "checkbox.border": "#243B52",
       "checkbox.foreground": "#EDE8DF",
@@ -4239,7 +4241,7 @@ export const DIRECTIONS = [
       "deleted": "#C81E4F"
     },
     "syntax": {
-      "comment": "#9AA293",
+      "comment": "#868E7F",
       "keyword": "#5E6B58",
       "keywordJoin": "#5E6B58",
       "function": "#0F766E",

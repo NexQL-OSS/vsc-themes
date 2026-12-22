@@ -262,6 +262,11 @@ export const CONCEPT_DIRECTIONS = [
       operator: "#858C97",
       constant: "#FFA588",
     },
+    workbenchOverrides: {
+      "editorInlayHint.foreground": "#758392",
+      "inlineChatInput.placeholderForeground": "#768493",
+      "input.placeholderForeground": "#768493",
+    },
   },
   {
     id: "nexql-spectrum",
@@ -330,7 +335,7 @@ export const CONCEPT_DIRECTIONS = [
       fg0: "#B8B8BA",
       fg1: "#9E9E9F",
       fg2: "#838385",
-      fg3: "#4F4F51",
+      fg3: "#7E7E80",
       border0: "#1A1A1C", // Muted borders
       border1: "#1E1E20",
     },
@@ -353,7 +358,7 @@ export const CONCEPT_DIRECTIONS = [
       deleted: "#8F4F58",
     },
     syntax: {
-      comment: "#4F4F51",
+      comment: "#626264",
       keyword: "#838385",
       keywordJoin: "#838385",
       function: "#9E9E9F",
@@ -363,8 +368,13 @@ export const CONCEPT_DIRECTIONS = [
       alias: "#838385",
       string: "#B8B8BA",
       number: "#B8B8BA",
-      operator: "#4F4F51",
+      operator: "#7E7E80",
       constant: "#B8B8BA",
+    },
+    workbenchOverrides: {
+      "activityBar.inactiveForeground": "#4F4F51",
+      "editorLineNumber.foreground": "#626264",
+      "gitDecoration.ignoredResourceForeground": "#4F4F51",
     },
   },
 
@@ -602,7 +612,7 @@ export const CONCEPT_DIRECTIONS = [
       fg0: "#C9D1D9",
       fg1: "#A0A0A0",
       fg2: "#6E7681",
-      fg3: "#484F58",
+      fg3: "#747B85",
       border0: "#21262D",
       border1: "#30363D",
     },
@@ -625,7 +635,7 @@ export const CONCEPT_DIRECTIONS = [
       deleted: "#FF4D6D",
     },
     syntax: {
-      comment: "#484F58",
+      comment: "#586069",
       keyword: "#6E7681",
       keywordJoin: "#6E7681",
       function: "#858C97",
@@ -635,10 +645,16 @@ export const CONCEPT_DIRECTIONS = [
       alias: "#6E7681",
       string: "#161B22", // Redacted string matching editor background
       number: "#161B22", // Redacted number matching editor background
-      operator: "#484F58",
+      operator: "#747B85",
       constant: "#161B22",
     },
     workbenchOverrides: {
+      "chat.slashCommandForeground": "#798896",
+      "editorInlayHint.foreground": "#7B838C",
+      "editorLineNumber.foreground": "#586069",
+      "gitDecoration.ignoredResourceForeground": "#484F58",
+      "inlineChatInput.placeholderForeground": "#7C838D",
+      "input.placeholderForeground": "#7C838D",
       "editorUnnecessaryCode.opacity": "#00000033",
     },
   },

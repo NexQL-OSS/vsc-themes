@@ -45,7 +45,7 @@
     "chat.requestBackground": "#FAF9F5",
     "chat.requestBorder": "#D9D5CC",
     "chat.slashCommandBackground": "#cc785c33",
-    "chat.slashCommandForeground": "#CC785C",
+    "chat.slashCommandForeground": "#9E4E33",
     "checkbox.background": "#FFFFFF",
     "checkbox.border": "#D9D5CC",
     "checkbox.foreground": "#1A1917",
