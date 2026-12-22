@@ -112,7 +112,7 @@
     "editorCodeLens.foreground": "#607085",
     "editorCursor.foreground": "#FFFFFF",
     "editorError.foreground": "#FF1744",
-    "editorGhostText.foreground": "#607085a6",
+    "editorGhostText.foreground": "#535f6e",
     "editorGroupHeader.tabsBackground": "#080B10",
     "editorGroupHeader.tabsBorder": "#1C2230",
     "editorGutter.addedBackground": "#00E676",

@@ -1,4 +1,4 @@
-import { parseHex, toHex } from "./utils.mjs";
+import { contrastRatio, parseHex, toHex } from "./utils.mjs";
 
 /**
  * Paint `fg` (maybe translucent) over an opaque `bg`.
@@ -36,6 +36,42 @@ function toLab([r, g, b]) {
   const y = f(0.2126729 * r + 0.7151522 * g + 0.072175 * b);
   const z = f((0.0193339 * r + 0.119192 * g + 0.9503041 * b) / 1.08883);
   return [116 * y - 16, 500 * (x - y), 200 * (y - z)];
+}
+
+/** @param {Triple} lab @returns {string} nearest sRGB hex */
+function labToHex([L, a, b]) {
+  const inverse = (t) => (t ** 3 > 216 / 24389 ? t ** 3 : (116 * t - 16) / (24389 / 27));
+  const fy = (L + 16) / 116;
+  const x = inverse(fy + a / 500) * 0.95047;
+  const y = inverse(fy);
+  const z = inverse(fy - b / 200) * 1.08883;
+  const channel = (c) => {
+    const v = Math.min(1, Math.max(0, c));
+    return 255 * (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055);
+  };
+  return toHex({
+    r: channel(3.2404542 * x - 1.5371385 * y - 0.4985314 * z),
+    g: channel(-0.969266 * x + 1.8760108 * y + 0.041556 * z),
+    b: channel(0.0556434 * x - 0.2040259 * y + 1.0572252 * z),
+  });
+}
+
+/**
+ * Smallest lightness change that gives `color` at least `min` contrast on `bg`.
+ * Hue stays the same. A color that is readable already comes back unchanged.
+ * @param {string} color opaque
+ * @param {string} bg opaque
+ * @param {number} min
+ */
+export function readable(color, bg, min) {
+  if (contrastRatio(color, bg) >= min) return color;
+  const [L, a, b] = toLab(toLinear(color));
+  const step = contrastRatio("#FFFFFF", bg) > contrastRatio("#000000", bg) ? 0.25 : -0.25;
+  for (let l = L + step; l > 0 && l < 100; l += step) {
+    const out = labToHex([l, a, b]);
+    if (contrastRatio(out, bg) >= min) return out;
+  }
+  return step > 0 ? "#ffffff" : "#000000";
 }
 
 const rad = (deg) => (deg * Math.PI) / 180;

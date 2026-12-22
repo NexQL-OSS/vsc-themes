@@ -1,3 +1,4 @@
+import { over, readable } from "./color-math.mjs";
 import { contrastRatio, darken, isHighContrast, lighten, sortColors, withAlpha } from "./utils.mjs";
 
 /** NexQL brand ribbon hues (extension defaults). */
@@ -9,22 +10,6 @@ const RIBBON_HUES = {
   orange: "#F26B3A",
   amber: "#F5B23A",
 };
-
-/**
- * Nudge `color` toward readable (lighter on dark, darker on light) until it
- * reaches `min` contrast against `bg`.
- * @param {string} color
- * @param {string} bg
- * @param {number} min
- * @param {boolean} isLight
- */
-function ensureContrast(color, bg, min, isLight) {
-  let out = color.slice(0, 7);
-  for (let i = 0; i < 40 && contrastRatio(out, bg) < min; i++) {
-    out = isLight ? darken(out, 0.05) : lighten(out, 0.05);
-  }
-  return out;
-}
 
 /** @typedef {import('./directions/types.mjs').DirectionSpec} DirectionSpec */
 
@@ -51,9 +36,19 @@ export function buildPreviewWorkbench(direction) {
   const isLight = direction.type === "light" || direction.uiTheme === "vs" || direction.uiTheme === "hc-light";
   const bgEditor = s.bg0;
   const brandMin = isHc ? 7 : 4.5;
-  const brand = (hex) => ensureContrast(hex, bgEditor, brandMin, isLight);
+  const brand = (hex) => readable(hex, bgEditor, brandMin);
   const accent = brand(a.focus);
   const accentFg = contrastRatio(s.bg0, accent) >= contrastRatio(s.fg0, accent) ? s.bg0 : s.fg0;
+  // Text keeps its hue but moves in lightness until it is readable where it sits.
+  const slashBackground = alphaColor(a.focus, 0.2, s.bg3);
+  const slashText = readable(a.focus, over(slashBackground, bgEditor), 4.5);
+  const faded = over(withAlpha(s.fg3, 0.65), bgEditor);
+  const ghostText = contrastRatio(faded, bgEditor) >= 3 ? alphaColor(s.fg3, 0.65, s.fg3) : readable(faded, bgEditor, 3);
+  const gitText = (hex) => readable(hex, s.bg1, 4.5);
+  // Buttons and badges draw their label in the editor background color.
+  const fadedFill = alphaColor(accent, 0.85, accent);
+  const fillHover =
+    contrastRatio(s.bg0, over(fadedFill, bgEditor)) >= 4.5 ? fadedFill : isLight ? darken(accent, 0.12) : lighten(accent, 0.12);
   const ribbon = (hex) => (isLight ? darken(hex, 0.2) : hex);
 
   /** @type {Record<string, string>} */
@@ -92,7 +87,7 @@ export function buildPreviewWorkbench(direction) {
     "activityBar.inactiveForeground": s.fg3,
     "activityBar.border": s.border0,
     "activityBar.activeBorder": a.focus,
-    "activityBarBadge.background": a.focus,
+    "activityBarBadge.background": accent,
     "activityBarBadge.foreground": s.bg0,
 
     "sideBar.background": s.bg1,
@@ -113,7 +108,7 @@ export function buildPreviewWorkbench(direction) {
     "list.focusForeground": a.listActiveFg,
     "list.focusOutline": alphaColor(a.focus, 0.5, a.focus),
     "list.focusHighlightForeground": alphaColor(a.focus, 0.75, a.focus),
-    "list.highlightForeground": a.focus,
+    "list.highlightForeground": accent,
     "list.errorForeground": a.error,
     "list.warningForeground": a.warning,
     "list.filterMatchBackground": alphaColor(a.findMatch, 0.35, s.bg3),
@@ -127,7 +122,7 @@ export function buildPreviewWorkbench(direction) {
     "editor.background": s.bg0,
     "editor.foreground": s.fg1,
     "editorLineNumber.foreground": s.fg3,
-    "editorLineNumber.activeForeground": a.cursor,
+    "editorLineNumber.activeForeground": readable(a.cursor, bgEditor, 4.5),
     "editorCursor.foreground": a.cursor,
     "editor.selectionBackground": a.selection,
     "editor.inactiveSelectionBackground": alphaColor(s.bg3, 0.8, s.bg3),
@@ -151,13 +146,13 @@ export function buildPreviewWorkbench(direction) {
     "editorError.foreground": a.error,
     "editorWarning.foreground": a.warning,
     "editorInfo.foreground": a.focus,
-    "editorGhostText.foreground": alphaColor(s.fg3, 0.65, s.fg3),
+    "editorGhostText.foreground": ghostText,
     "editorInlayHint.foreground": s.fg3,
     "editorInlayHint.background": alphaColor(s.bg2, 0.9, s.bg2),
     "editorSuggestWidget.background": s.bg2,
     "editorSuggestWidget.border": s.border1,
     "editorSuggestWidget.foreground": s.fg1,
-    "editorSuggestWidget.highlightForeground": a.focus,
+    "editorSuggestWidget.highlightForeground": accent,
     "editorSuggestWidget.selectedBackground": a.listActive,
     "editorSuggestWidget.selectedForeground": a.listActiveFg,
     "editorHoverWidget.background": s.bg2,
@@ -177,7 +172,7 @@ export function buildPreviewWorkbench(direction) {
     "breadcrumb.foreground": s.fg3,
     "breadcrumb.background": s.bg1,
     "breadcrumb.focusForeground": s.fg0,
-    "breadcrumb.activeSelectionForeground": a.focus,
+    "breadcrumb.activeSelectionForeground": accent,
 
     "panel.background": s.bg2,
     "panel.border": s.border0,
@@ -188,12 +183,12 @@ export function buildPreviewWorkbench(direction) {
     "statusBar.background": a.statusBar,
     "statusBar.foreground": a.statusBarFg,
     "statusBar.border": s.border0,
-    "statusBar.debuggingBackground": a.warning,
+    "statusBar.debuggingBackground": readable(a.warning, bgEditor, 4.5),
     "statusBar.debuggingForeground": s.bg0,
     "statusBar.noFolderBackground": s.bg2,
     "statusBar.noFolderForeground": s.fg1,
     "statusBarItem.hoverBackground": alphaColor(a.focus, 0.2, s.bg3),
-    "statusBarItem.remoteBackground": a.focus,
+    "statusBarItem.remoteBackground": accent,
     "statusBarItem.remoteForeground": s.bg0,
 
     "terminal.background": s.bg0,
@@ -228,17 +223,17 @@ export function buildPreviewWorkbench(direction) {
     "inputValidation.warningBackground": alphaColor(a.warning, 0.15, s.bg2),
     "inputValidation.warningBorder": a.warning,
 
-    "button.background": a.focus,
+    "button.background": accent,
     "button.foreground": s.bg0,
-    "button.hoverBackground": alphaColor(a.focus, 0.85, a.focus),
+    "button.hoverBackground": fillHover,
     "button.secondaryBackground": s.bg3,
     "button.secondaryForeground": s.fg1,
-    "extensionButton.background": a.focus,
+    "extensionButton.background": accent,
     "extensionButton.foreground": s.bg0,
-    "extensionButton.hoverBackground": alphaColor(a.focus, 0.85, a.focus),
-    "extensionButton.prominentBackground": a.focus,
+    "extensionButton.hoverBackground": fillHover,
+    "extensionButton.prominentBackground": accent,
     "extensionButton.prominentForeground": s.bg0,
-    "extensionButton.prominentHoverBackground": alphaColor(a.focus, 0.85, a.focus),
+    "extensionButton.prominentHoverBackground": fillHover,
     "dropdown.background": s.bg2,
     "dropdown.foreground": s.fg0,
     "dropdown.border": s.border1,
@@ -272,13 +267,13 @@ export function buildPreviewWorkbench(direction) {
 
     "textLink.foreground": accent,
     "textLink.activeForeground": accent,
-    "textPreformat.foreground": ensureContrast(s.fg2, s.bg3, 4.5, isLight),
+    "textPreformat.foreground": readable(s.fg2, s.bg3, 4.5),
     "textPreformat.background": s.bg3,
     "textCodeBlock.background": s.bg2,
 
-    "gitDecoration.addedResourceForeground": a.added,
-    "gitDecoration.modifiedResourceForeground": a.modified,
-    "gitDecoration.deletedResourceForeground": a.deleted,
+    "gitDecoration.addedResourceForeground": gitText(a.added),
+    "gitDecoration.modifiedResourceForeground": gitText(a.modified),
+    "gitDecoration.deletedResourceForeground": gitText(a.deleted),
 
     "keybindingLabel.background": s.bg3,
     "keybindingLabel.foreground": s.fg0,
@@ -287,8 +282,8 @@ export function buildPreviewWorkbench(direction) {
     // Chat and AI
     "chat.requestBackground": s.bg0,
     "chat.requestBorder": s.border0,
-    "chat.slashCommandBackground": alphaColor(a.focus, 0.2, s.bg3),
-    "chat.slashCommandForeground": a.focus,
+    "chat.slashCommandBackground": slashBackground,
+    "chat.slashCommandForeground": slashText,
     "chat.avatarBackground": s.bg2,
     "chat.avatarForeground": s.fg1,
     "inlineChat.background": s.bg2,
@@ -317,7 +312,7 @@ export function buildPreviewWorkbench(direction) {
     // Radio & Gauge
     "radio.activeBackground": alphaColor(a.focus, 0.2, s.bg3),
     "radio.activeBorder": a.focus,
-    "radio.activeForeground": a.focus,
+    "radio.activeForeground": accent,
     "radio.inactiveBackground": s.bg2,
     "radio.inactiveBorder": s.border1,
     "radio.inactiveForeground": s.fg2,
@@ -398,7 +393,7 @@ export function buildPreviewWorkbench(direction) {
     "notifications.foreground": s.fg1,
     "notifications.border": s.border0,
     "notificationToast.border": s.border1,
-    "notificationLink.foreground": a.focus,
+    "notificationLink.foreground": accent,
     "notificationsErrorIcon.foreground": a.error,
     "notificationsWarningIcon.foreground": a.warning,
     "notificationsInfoIcon.foreground": a.focus,
@@ -430,11 +425,11 @@ export function buildPreviewWorkbench(direction) {
     "editorOverviewRuler.infoForeground": a.focus,
 
     // Git decorations (full set)
-    "gitDecoration.untrackedResourceForeground": a.added,
+    "gitDecoration.untrackedResourceForeground": gitText(a.added),
     "gitDecoration.ignoredResourceForeground": s.fg3,
     "gitDecoration.conflictingResourceForeground": a.error,
-    "gitDecoration.stageModifiedResourceForeground": a.modified,
-    "gitDecoration.stageDeletedResourceForeground": a.deleted,
+    "gitDecoration.stageModifiedResourceForeground": gitText(a.modified),
+    "gitDecoration.stageDeletedResourceForeground": gitText(a.deleted),
     "gitDecoration.submoduleResourceForeground": a.focus,
     "gitDecoration.renamedResourceForeground": a.success,
 
@@ -553,7 +548,7 @@ export function buildPreviewWorkbench(direction) {
 
     // Editor extras
     "editorCodeLens.foreground": s.fg3,
-    "editorLink.activeForeground": a.focus,
+    "editorLink.activeForeground": accent,
     "editor.foldBackground": alphaColor(a.focus, 0.1, s.bg1),
     "editorLightBulb.foreground": a.warning,
     "editorLightBulbAutoFix.foreground": a.focus,

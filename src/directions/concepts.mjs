@@ -226,7 +226,7 @@ export const CONCEPT_DIRECTIONS = [
       fg0: "#E6EDF3",
       fg1: "#C9D1D9",
       fg2: "#858C97",
-      fg3: "#586674",
+      fg3: "#6E7C8B",
       border0: "#21262D",
       border1: "#30363D",
     },
@@ -263,6 +263,8 @@ export const CONCEPT_DIRECTIONS = [
       constant: "#FFA588",
     },
     workbenchOverrides: {
+      "editorLineNumber.foreground": "#586674",
+      "gitDecoration.ignoredResourceForeground": "#586674",
       "editorInlayHint.foreground": "#758392",
       "inlineChatInput.placeholderForeground": "#768493",
       "input.placeholderForeground": "#768493",
@@ -636,13 +638,13 @@ export const CONCEPT_DIRECTIONS = [
     },
     syntax: {
       comment: "#586069",
-      keyword: "#6E7681",
-      keywordJoin: "#6E7681",
+      keyword: "#747C87",
+      keywordJoin: "#747C87",
       function: "#858C97",
-      type: "#6E7681",
+      type: "#747C87",
       table: "#A0A0A0",
       column: "#A0A0A0",
-      alias: "#6E7681",
+      alias: "#747C87",
       string: "#161B22", // Redacted string matching editor background
       number: "#161B22", // Redacted number matching editor background
       operator: "#747B85",
