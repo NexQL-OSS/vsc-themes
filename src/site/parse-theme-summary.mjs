@@ -57,6 +57,7 @@ export function familyFromId(id) {
   if (id.startsWith("oled")) return "OLED";
   if (id.startsWith("break-of-dawn")) return "Break of Dawn";
   if (id.startsWith("contrast")) return "Contrast";
+  if (id.startsWith("colorblind")) return "Colorblind";
   if (id.startsWith("sentinel")) return "Sentinel";
   if (id.startsWith("paper-white") || id.startsWith("paper")) return "Paper";
   if (id.startsWith("first-light") || id.startsWith("high-noon") || id.startsWith("golden-hour") || id.startsWith("midnight-oil")) return "Circadian";

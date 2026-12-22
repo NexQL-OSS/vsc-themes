@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Quality gate, run by `npm run check`, check.yml and publish.yml.
-// Structure checks fail the build. Color checks only warn until 1.0.
+// Everything here fails the build, except red against green in diffs and prod/dev
+// colors outside the Colorblind pair: those only warn.
 //
-//   --update-baseline  store today's color failures in quality-baseline.json
+//   --update-baseline  store the color failures that may stay in quality-baseline.json
 
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -14,7 +15,7 @@ import { isKnownColorId, VSCODE_VERSION } from "../src/color-ids.mjs";
 import { DIRECTIONS } from "../src/directions/index.mjs";
 import { STATIC_THEMES } from "../src/static-themes.mjs";
 import { RETIRED_THEMES } from "../src/retired.mjs";
-import { measureContrast, measureSeparation, themeDistance } from "../src/theme-quality.mjs";
+import { isColorblindTheme, measureContrast, measureSentinels, measureSeparation, themeDistance } from "../src/theme-quality.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (file) => readFileSync(path.join(root, file), "utf8");
@@ -31,7 +32,7 @@ const annotate = (level, message) => {
   else console.log(`${level}: ${message}`);
 };
 
-// --- Structure: these block ---------------------------------------------------
+// --- Structure ----------------------------------------------------------------
 
 function checkGeneratedFiles() {
   const expected = new Map(DIRECTIONS.map((d) => [d.filename, serializeTheme(buildThemeJson(d))]));
@@ -115,50 +116,68 @@ function checkReadme() {
       errors.push(`README says ${count} themes; package.json has ${labels.length}.`);
     }
   }
-  const leaving = readme.split(/^### Leaving in 1\.0$/m)[1]?.split(/^##+ /m)[0] ?? "";
   for (const { id, replacement } of RETIRED_THEMES) {
-    if (!leaving.includes(`| ${id} | ${replacement} |`)) errors.push(`README "Leaving in 1.0" misses "${id}" -> "${replacement}".`);
+    const row = `| ${id} | ${replacement} | \`"workbench.colorTheme": "${replacement}"\` |`;
+    for (const file of ["README.md", "CHANGELOG.md"]) if (!read(file).includes(row)) errors.push(`${file} misses the row: ${row}`);
   }
 }
 
-// --- Colors: these warn -------------------------------------------------------
+// --- Colors -------------------------------------------------------------------
 
 function measureColors() {
   const themes = contributed.map((t) => JSON.parse(read(t.path)));
+  /** @type {Array<{ theme: string, check: string, value: number, target: number, with?: string }>} */
   const failures = [];
-  const fail = (theme, check, value, target) =>
-    failures.push({ theme, check, value: Math.round(value * 100) / 100, target });
+  const fail = (theme, check, value, target, other) =>
+    failures.push({ theme, check, value: Math.round(value * 100) / 100, target, ...(other && { with: other }) });
   for (const theme of themes) {
     for (const key of Object.keys(theme.colors)) if (!isKnownColorId(key)) fail(theme.name, `unknown key:${key}`, 0, 1);
     for (const m of [...measureContrast(theme), ...measureSeparation(theme)]) {
       if (m.value < m.target) fail(theme.name, m.check, m.value, m.target);
     }
   }
+  for (const m of measureSentinels(themes)) if (m.value < m.target) fail(m.theme, m.check, m.value, m.target);
   // Mute, OLED and Sentinel share one palette on purpose.
   const sameFamily = (name) => /^NexQL (Mute|OLED|Sentinel) /.test(name);
   themes.forEach((a, i) => {
     for (const b of themes.slice(i + 1)) {
       if (sameFamily(a.name) && sameFamily(b.name)) continue;
       const distance = themeDistance(a, b);
-      if (distance < 6) fail(a.name, `duplicate of ${b.name}`, distance, 6);
+      if (distance < 6) fail(a.name, `duplicate of ${b.name}`, distance, 6, b.name);
     }
   });
   return failures.sort((a, b) => a.theme.localeCompare(b.theme, "en") || a.check.localeCompare(b.check, "en"));
 }
 
+const retiredIds = new Set(RETIRED_THEMES.map((r) => r.id));
+
+/** Red against green in diffs and prod/dev colors is only a warning outside the Colorblind pair. */
+const onlyWarns = (f) => !isColorblindTheme(f.theme) && /^separation:(diff added\/removed|prod\/dev)$/.test(f.check);
+
+/** Known failures may stay on the list for those two checks, and for themes in src/retired.mjs. */
+const mayBeKnown = (f) =>
+  !f.check.startsWith("unknown key:") && (onlyWarns(f) || retiredIds.has(f.theme) || retiredIds.has(f.with));
+
 function checkColors() {
   const failures = measureColors();
+  const describe = (f) => `${f.theme}: ${f.check} is ${f.value}, target ${f.target}`;
   if (process.argv.includes("--update-baseline")) {
-    const lines = failures.map((f) => `    ${JSON.stringify(f)}`).join(",\n");
+    const known = failures.filter(mayBeKnown);
+    const lines = known.map((f) => `    ${JSON.stringify(f)}`).join(",\n");
     writeFileSync(
       path.join(root, "quality-baseline.json"),
       `{\n  "vscode": ${JSON.stringify(VSCODE_VERSION)},\n  "entries": [\n${lines}\n  ]\n}\n`,
     );
-    console.log(`Baseline: ${failures.length} entries written.`);
+    console.log(`Baseline: ${known.length} entries written.`);
+    for (const f of failures) if (!mayBeKnown(f)) errors.push(`${describe(f)}. This has to be fixed.`);
     return;
   }
   const key = (e) => `${e.theme}|${e.check}`;
-  const baseline = new Map(JSON.parse(read("quality-baseline.json")).entries.map((e) => [key(e), e]));
+  const baseline = new Map();
+  for (const e of JSON.parse(read("quality-baseline.json")).entries) {
+    if (mayBeKnown(e)) baseline.set(key(e), e);
+    else errors.push(`quality-baseline.json must not list "${e.theme}: ${e.check}".`);
+  }
   let known = 0;
   let fresh = 0;
   for (const f of failures) {
@@ -169,10 +188,12 @@ function checkColors() {
       continue;
     }
     fresh += 1;
-    annotate("warning", `${f.theme}: ${f.check} is ${f.value}, target ${f.target}${old ? `, was ${old.value}` : ""}`);
+    const message = `${describe(f)}${old ? `, was ${old.value}` : ""}`;
+    if (onlyWarns(f)) annotate("warning", message);
+    else errors.push(message);
   }
   for (const e of baseline.values()) {
-    annotate("warning", `${e.theme}: ${e.check} passes now. Remove it from quality-baseline.json (npm run check -- --update-baseline).`);
+    errors.push(`${e.theme}: ${e.check} passes now. Run npm run check -- --update-baseline.`);
   }
   if (known) annotate("notice", `${known} known color failures are in quality-baseline.json.`);
   console.log(`Colors: ${known} known, ${fresh} new.`);

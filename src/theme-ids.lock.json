@@ -154,5 +154,13 @@
   "NexQL Bloom": {
     "path": "./themes/nexql-bloom-color-theme.json",
     "uiTheme": "vs"
+  },
+  "NexQL Colorblind Dark": {
+    "path": "./themes/nexql-colorblind-dark-color-theme.json",
+    "uiTheme": "vs-dark"
+  },
+  "NexQL Colorblind Light": {
+    "path": "./themes/nexql-colorblind-light-color-theme.json",
+    "uiTheme": "vs"
   }
 }

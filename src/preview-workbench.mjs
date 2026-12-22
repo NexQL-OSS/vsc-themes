@@ -821,6 +821,23 @@ export function buildPreviewWorkbench(direction) {
     colors.contrastBorder = s.border0;
   }
 
+  if (direction.tintWindow) {
+    const tint = a.statusBar;
+    const quiet = mix(tint, s.bg1, 0.35);
+    Object.assign(colors, {
+      "titleBar.activeBackground": tint,
+      "titleBar.activeForeground": a.statusBarFg,
+      "titleBar.inactiveBackground": quiet,
+      "titleBar.inactiveForeground": readable(s.fg3, quiet, 4.5),
+      "activityBar.background": tint,
+      "activityBar.foreground": a.statusBarFg,
+      "activityBar.inactiveForeground": readable(s.fg3, tint, 4.5),
+      "activityBar.activeBorder": a.statusBarFg,
+      "statusBar.noFolderBackground": tint,
+      "statusBar.noFolderForeground": a.statusBarFg,
+    });
+  }
+
   for (let i = 0; i < 6; i += 1) {
     if (brackets[i]) {
       colors[`editorBracketHighlight.foreground${i + 1}`] = brackets[i];

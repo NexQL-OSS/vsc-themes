@@ -102,7 +102,7 @@ export const LIGHT_DIRECTIONS = [
       keyword: "#8A5AA8",
       keywordJoin: "#8A5AA8",
       function: "#4A60AB",
-      type: "#7E4DAE",
+      type: "#7340A6",
       table: "#282836",
       column: "#282836",
       alias: "#282836",
@@ -111,7 +111,7 @@ export const LIGHT_DIRECTIONS = [
       operator: "#4A60AB",
       constant: "#A25D00",
     },
-    bracketColors: ["#8A5AA8", "#4A60AB", "#7E4DAE", "#B84D11", "#8A5AA8", "#7C7B90"],
+    bracketColors: ["#8A5AA8", "#4A60AB", "#7340A6", "#B84D11", "#8A5AA8", "#7C7B90"],
     workbenchOverrides: {
       "editorLineNumber.foreground": "#7C7B90",
       "gitDecoration.ignoredResourceForeground": "#7C7B90",
@@ -184,6 +184,7 @@ export const LIGHT_DIRECTIONS = [
     label: "NexQL Sentinel Prod Light",
     settingsId: "NexQL Sentinel Prod Light",
     filename: "nexql-sentinel-prod-light-color-theme.json",
+    tintWindow: true,
     uiTheme: "vs",
     type: "light",
     surfaces: {
@@ -205,7 +206,7 @@ export const LIGHT_DIRECTIONS = [
       selection: "#5457C033",
       listActive: "#E7E4E4",
       listActiveFg: "#222222",
-      statusBar: "#E8C8CD",
+      statusBar: "#E0A8A0",
       statusBarFg: "#401015",
       tabActiveTop: "#5457C0",
       activityBar: "#222222",
@@ -234,8 +235,6 @@ export const LIGHT_DIRECTIONS = [
     workbenchOverrides: {
       "editorLineNumber.foreground": "#777777",
       "gitDecoration.ignoredResourceForeground": "#777777",
-      "titleBar.activeBackground": "#E8C8CD",
-      "titleBar.activeForeground": "#401015",
     },
   },
   {
@@ -243,6 +242,7 @@ export const LIGHT_DIRECTIONS = [
     label: "NexQL Sentinel Staging Light",
     settingsId: "NexQL Sentinel Staging Light",
     filename: "nexql-sentinel-staging-light-color-theme.json",
+    tintWindow: true,
     uiTheme: "vs",
     type: "light",
     surfaces: {
@@ -264,7 +264,7 @@ export const LIGHT_DIRECTIONS = [
       selection: "#5457C033",
       listActive: "#E7E4E4",
       listActiveFg: "#222222",
-      statusBar: "#EADBC3",
+      statusBar: "#F5E7A0",
       statusBarFg: "#4D3C12",
       tabActiveTop: "#5457C0",
       activityBar: "#222222",
@@ -293,8 +293,6 @@ export const LIGHT_DIRECTIONS = [
     workbenchOverrides: {
       "editorLineNumber.foreground": "#777777",
       "gitDecoration.ignoredResourceForeground": "#777777",
-      "titleBar.activeBackground": "#EADBC3",
-      "titleBar.activeForeground": "#4D3C12",
     },
   },
   {
@@ -302,6 +300,7 @@ export const LIGHT_DIRECTIONS = [
     label: "NexQL Sentinel Dev Light",
     settingsId: "NexQL Sentinel Dev Light",
     filename: "nexql-sentinel-dev-light-color-theme.json",
+    tintWindow: true,
     uiTheme: "vs",
     type: "light",
     surfaces: {
@@ -323,8 +322,8 @@ export const LIGHT_DIRECTIONS = [
       selection: "#5457C033",
       listActive: "#E7E4E4",
       listActiveFg: "#222222",
-      statusBar: "#CDE2CD",
-      statusBarFg: "#1B3B1B",
+      statusBar: "#A8CCF2",
+      statusBarFg: "#102A4D",
       tabActiveTop: "#5457C0",
       activityBar: "#222222",
       error: "#C2187E",
@@ -352,8 +351,6 @@ export const LIGHT_DIRECTIONS = [
     workbenchOverrides: {
       "editorLineNumber.foreground": "#777777",
       "gitDecoration.ignoredResourceForeground": "#777777",
-      "titleBar.activeBackground": "#CDE2CD",
-      "titleBar.activeForeground": "#1B3B1B",
     },
   },
 ];

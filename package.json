@@ -276,6 +276,18 @@
         "label": "NexQL Bloom",
         "uiTheme": "vs",
         "path": "./themes/nexql-bloom-color-theme.json"
+      },
+      {
+        "id": "NexQL Colorblind Dark",
+        "label": "NexQL Colorblind Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nexql-colorblind-dark-color-theme.json"
+      },
+      {
+        "id": "NexQL Colorblind Light",
+        "label": "NexQL Colorblind Light",
+        "uiTheme": "vs",
+        "path": "./themes/nexql-colorblind-light-color-theme.json"
       }
     ]
   },

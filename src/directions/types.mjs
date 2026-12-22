@@ -72,6 +72,7 @@
  * @property {DirectionAccents} accents
  * @property {DirectionSyntax} syntax
  * @property {Record<string, string>} [workbenchOverrides]
+ * @property {boolean} [tintWindow] Give the title and activity bars the status bar color too, to mark an environment
  * @property {TokenRule[]} [tokenOverrides] Rules appended after the generated ones, so they win for the same scope
  * @property {Record<string, any>} [semanticOverrides] Semantic rules set on top of the generated ones
  * @property {string[]} [bracketColors] Up to 6 bracket highlight colors

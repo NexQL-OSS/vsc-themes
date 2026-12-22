@@ -23,6 +23,5 @@ jobs:
       - name: Structure and contrast rules
         run: npm run validate
 
-      # Structure problems fail here. Color problems only warn until 1.0.
       - name: Quality gate
         run: npm run check
