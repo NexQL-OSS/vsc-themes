@@ -1,3 +1,6 @@
+import { readable } from "./color-math.mjs";
+import { isHighContrast } from "./utils.mjs";
+
 /** @typedef {import('./directions/types.mjs').DirectionSpec} DirectionSpec */
 
 /**
@@ -6,6 +9,7 @@
  */
 export function buildPreviewTokenColors(direction) {
   const s = direction.syntax;
+  const text = (hex) => readable(hex, direction.surfaces.bg0, isHighContrast(direction.type) ? 7 : 4.5);
 
   const decorator = s.decorator ?? s.type;
   const templateLiteral = s.templateLiteral ?? s.string;
@@ -288,23 +292,23 @@ export function buildPreviewTokenColors(direction) {
     {
       name: "Diff inserted",
       scope: ["markup.inserted", "meta.diff.header.to-file"],
-      settings: { foreground: direction.accents.added },
+      settings: { foreground: text(direction.accents.added) },
     },
     {
       name: "Diff deleted",
       scope: ["markup.deleted", "meta.diff.header.from-file"],
-      settings: { foreground: direction.accents.deleted },
+      settings: { foreground: text(direction.accents.deleted) },
     },
     {
       name: "Diff changed",
       scope: ["markup.changed"],
-      settings: { foreground: direction.accents.modified },
+      settings: { foreground: text(direction.accents.modified) },
     },
     {
       name: "Invalid",
       scope: ["invalid", "invalid.illegal"],
       settings: {
-        foreground: direction.accents.error,
+        foreground: text(direction.accents.error),
         background: "#3A1828",
       },
     },

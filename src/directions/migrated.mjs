@@ -2309,11 +2309,11 @@ export const DIRECTIONS = [
       "type": "#386290",
       "table": "#386290",
       "column": "#1A1917",
-      "alias": "#AE6D53",
+      "alias": "#A26249",
       "string": "#2D7F4D",
       "number": "#946A1E",
       "operator": "#6A645C",
-      "constant": "#BD5341"
+      "constant": "#BC5240"
     },
     "bracketColors": [
       "#8D877D",
@@ -2419,8 +2419,6 @@ export const DIRECTIONS = [
       "editorUnnecessaryCode.opacity": "#00000080",
       "editorWidget.foreground": "#1A1917",
       "editorWidget.resizeBorder": "#CC785C",
-      "extensionBadge.remoteBackground": "#CC785C",
-      "extensionBadge.remoteForeground": "#FFFFFF",
       "extensionIcon.preReleaseForeground": "#8A6220",
       "extensionIcon.starForeground": "#946A1E",
       "extensionIcon.verifiedForeground": "#386290",
@@ -2512,7 +2510,6 @@ export const DIRECTIONS = [
       "peekViewTitleDescription.foreground": "#6B665F",
       "peekViewTitleLabel.foreground": "#1A1917",
       "pickerGroup.border": "#D9D5CC",
-      "pickerGroup.foreground": "#CC785C",
       "ports.iconRunningProcessForeground": "#2E7C4C",
       "problemsErrorIcon.foreground": "#A84B3A",
       "problemsInfoIcon.foreground": "#386290",
@@ -2538,12 +2535,8 @@ export const DIRECTIONS = [
       "settings.textInputBorder": "#D9D5CC",
       "sideBar.dropBackground": "#ECE9DF80",
       "statusBarItem.activeBackground": "#CC785C4D",
-      "statusBarItem.errorBackground": "#A84B3A",
-      "statusBarItem.errorForeground": "#FFFFFF",
       "statusBarItem.prominentBackground": "#CC785C59",
       "statusBarItem.prominentHoverBackground": "#CC785C73",
-      "statusBarItem.warningBackground": "#8A6220",
-      "statusBarItem.warningForeground": "#FFFFFF",
       "tab.lastPinnedBorder": "#D9D5CC",
       "tab.unfocusedActiveForeground": "#6B665F",
       "tab.unfocusedInactiveForeground": "#6B665F",
@@ -2611,7 +2604,7 @@ export const DIRECTIONS = [
           "meta.group"
         ],
         "settings": {
-          "foreground": "#877C70"
+          "foreground": "#7C7165"
         }
       },
       {
@@ -2636,7 +2629,7 @@ export const DIRECTIONS = [
           "meta.function.parameters variable"
         ],
         "settings": {
-          "foreground": "#AE6D53"
+          "foreground": "#A26249"
         }
       },
       {
@@ -2683,7 +2676,7 @@ export const DIRECTIONS = [
           "constant.regexp"
         ],
         "settings": {
-          "foreground": "#B07C26"
+          "foreground": "#9A6910"
         }
       },
       {
@@ -2694,7 +2687,7 @@ export const DIRECTIONS = [
           "entity.name.tag.tsx"
         ],
         "settings": {
-          "foreground": "#CC5E54"
+          "foreground": "#BC5048"
         }
       },
       {
@@ -2705,7 +2698,7 @@ export const DIRECTIONS = [
           "entity.other.attribute-name.tsx"
         ],
         "settings": {
-          "foreground": "#B46344"
+          "foreground": "#AD5D3F"
         }
       },
       {
@@ -2726,14 +2719,14 @@ export const DIRECTIONS = [
           "string.other.link"
         ],
         "settings": {
-          "foreground": "#207FDE",
+          "foreground": "#0074D2",
           "fontStyle": "underline"
         }
       }
     ],
     "semanticOverrides": {
       "boolean": "#946A1E",
-      "variable.readonly": "#BD5341",
+      "variable.readonly": "#BC5240",
       "property.readonly": "#3A6594",
       "member": "#3A6594",
       "property.declaration": "#3A6594"
@@ -3367,8 +3360,6 @@ export const DIRECTIONS = [
       "editorUnnecessaryCode.opacity": "#00000080",
       "editorWidget.foreground": "#EDE8DF",
       "editorWidget.resizeBorder": "#3F7AA8",
-      "extensionBadge.remoteBackground": "#3F7AA8",
-      "extensionBadge.remoteForeground": "#0A1118",
       "extensionIcon.preReleaseForeground": "#D9A032",
       "extensionIcon.starForeground": "#E5B04A",
       "extensionIcon.verifiedForeground": "#6BB3E8",
@@ -3460,7 +3451,6 @@ export const DIRECTIONS = [
       "peekViewTitleDescription.foreground": "#8A9DB0",
       "peekViewTitleLabel.foreground": "#EDE8DF",
       "pickerGroup.border": "#243B52",
-      "pickerGroup.foreground": "#3F7AA8",
       "ports.iconRunningProcessForeground": "#4FAF7A",
       "problemsErrorIcon.foreground": "#E87088",
       "problemsInfoIcon.foreground": "#6BB3E8",
@@ -3486,12 +3476,8 @@ export const DIRECTIONS = [
       "settings.textInputBorder": "#243B52",
       "sideBar.dropBackground": "#1A2B3D80",
       "statusBarItem.activeBackground": "#3F7AA84D",
-      "statusBarItem.errorBackground": "#E87088",
-      "statusBarItem.errorForeground": "#0A1118",
       "statusBarItem.prominentBackground": "#3F7AA859",
       "statusBarItem.prominentHoverBackground": "#3F7AA873",
-      "statusBarItem.warningBackground": "#D9A032",
-      "statusBarItem.warningForeground": "#0A1118",
       "tab.lastPinnedBorder": "#243B52",
       "tab.unfocusedActiveForeground": "#8A9DB0",
       "tab.unfocusedInactiveForeground": "#8A9DB0",
@@ -3538,7 +3524,7 @@ export const DIRECTIONS = [
           "meta.group"
         ],
         "settings": {
-          "foreground": "#4A6278"
+          "foreground": "#6E869D"
         }
       },
       {
@@ -3732,7 +3718,7 @@ export const DIRECTIONS = [
       "string": "#946A07",
       "number": "#946A02",
       "operator": "#4A6278",
-      "constant": "#996E12"
+      "constant": "#946A0C"
     },
     "bracketColors": [
       "#6B8499",
@@ -3837,8 +3823,6 @@ export const DIRECTIONS = [
       "editorUnnecessaryCode.opacity": "#00000080",
       "editorWidget.foreground": "#1A2B3D",
       "editorWidget.resizeBorder": "#336791",
-      "extensionBadge.remoteBackground": "#336791",
-      "extensionBadge.remoteForeground": "#FAFBFC",
       "extensionIcon.preReleaseForeground": "#A67A18",
       "extensionIcon.starForeground": "#996E12",
       "extensionIcon.verifiedForeground": "#4A8BC2",
@@ -3930,7 +3914,6 @@ export const DIRECTIONS = [
       "peekViewTitleDescription.foreground": "#4A6278",
       "peekViewTitleLabel.foreground": "#1A2B3D",
       "pickerGroup.border": "#C5D3E2",
-      "pickerGroup.foreground": "#336791",
       "ports.iconRunningProcessForeground": "#3D8B62",
       "problemsErrorIcon.foreground": "#C44D62",
       "problemsInfoIcon.foreground": "#4A8BC2",
@@ -3956,12 +3939,8 @@ export const DIRECTIONS = [
       "settings.textInputBorder": "#C5D3E2",
       "sideBar.dropBackground": "#DDE5EE80",
       "statusBarItem.activeBackground": "#3367914D",
-      "statusBarItem.errorBackground": "#C44D62",
-      "statusBarItem.errorForeground": "#FAFBFC",
       "statusBarItem.prominentBackground": "#33679159",
       "statusBarItem.prominentHoverBackground": "#33679173",
-      "statusBarItem.warningBackground": "#A67A18",
-      "statusBarItem.warningForeground": "#FAFBFC",
       "tab.lastPinnedBorder": "#C5D3E2",
       "tab.unfocusedActiveForeground": "#4A6278",
       "tab.unfocusedInactiveForeground": "#4A6278",
@@ -4008,7 +3987,7 @@ export const DIRECTIONS = [
           "meta.group"
         ],
         "settings": {
-          "foreground": "#6B8499"
+          "foreground": "#5B7489"
         }
       },
       {
@@ -4108,7 +4087,7 @@ export const DIRECTIONS = [
           "entity.name.tag.tsx"
         ],
         "settings": {
-          "foreground": "#3D8B62"
+          "foreground": "#317F57"
         }
       },
       {
@@ -4147,7 +4126,7 @@ export const DIRECTIONS = [
     ],
     "semanticOverrides": {
       "boolean": "#946A02",
-      "variable.readonly": "#996E12",
+      "variable.readonly": "#946A0C",
       "property.readonly": "#4A6278",
       "member": "#4A6278",
       "property.declaration": "#4A6278"
