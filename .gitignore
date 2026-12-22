@@ -153,3 +153,5 @@ pat
 *.vsix
 dist
 pat-open-vsx
+# The website lives in NexQL-OSS/Website; it must not come back here
+/site/
