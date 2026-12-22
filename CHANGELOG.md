@@ -6,18 +6,9 @@ All notable changes to NexQL Themes are documented in this file.
 
 ## 1.0.0
 
-- **New, as a preview:** NexQL Colorblind Dark and NexQL Colorblind Light. Diffs, errors, tests and environment colors use blue, orange and yellow instead of relying on red against green.
-- 27 themes now meet one contrast standard, checked on every build: text at 4.5:1, comments and line numbers at 3:1, and code in the two Contrast themes at 7:1. Redacted still hides strings and numbers by design. Ember Day, Drift Day, Claudy Day and Postgres Homage Day change the most.
-- Contrast Light uses a darker blue for keywords, buttons and focus.
-- Sentinel themes color the title and activity bars as well as the status bar, and production, staging and development are easier to tell apart. In the light set, development is now blue instead of green, like the dark set.
-- Agent, inline edit and chat views use theme colors, and every theme now colors the same parts of VS Code.
-- Theme ids are permanent. The README says what you can count on when you update.
+**14 themes were removed.** If you used one, VS Code switches to its default theme after the update. Put the line for your old theme in `settings.json` to get the closest one:
 
-### Themes outside the standard
-
-These 14 themes stay available but do not meet the standard. A later major version may remove them.
-
-| Theme | Closest theme in the standard | Line for `settings.json` |
+| Theme | Closest theme now | Line for `settings.json` |
 | --- | --- | --- |
 | NexQL First Light | NexQL Ember Day | `"workbench.colorTheme": "NexQL Ember Day"` |
 | NexQL High Noon | NexQL Paper White | `"workbench.colorTheme": "NexQL Paper White"` |
@@ -33,6 +24,15 @@ These 14 themes stay available but do not meet the standard. A later major versi
 | NexQL Solstice | NexQL Claudy Night | `"workbench.colorTheme": "NexQL Claudy Night"` |
 | NexQL Harvest | NexQL Ember Dark | `"workbench.colorTheme": "NexQL Ember Dark"` |
 | NexQL Bloom | NexQL Drift Day | `"workbench.colorTheme": "NexQL Drift Day"` |
+
+### Changes
+
+- **New, as a preview:** NexQL Colorblind Dark and NexQL Colorblind Light. Diffs, errors, tests and environment colors use blue, orange and yellow instead of relying on red against green.
+- All 27 themes meet one contrast standard, checked on every build: text at 4.5:1, comments and line numbers at 3:1, and code in the two Contrast themes at 7:1. Redacted still hides strings and numbers by design. Ember Day, Drift Day, Claudy Day and Postgres Homage Day change the most.
+- Contrast Light uses a darker blue for keywords, buttons and focus.
+- Sentinel themes color the title and activity bars as well as the status bar, and production, staging and development are easier to tell apart. In the light set, development is now blue instead of green, like the dark set.
+- Agent, inline edit and chat views use theme colors, and every theme now colors the same parts of VS Code.
+- Theme ids are permanent. The README says what you can count on when you update.
 
 ## 0.2.0
 

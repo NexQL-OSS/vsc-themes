@@ -60,11 +60,8 @@ export function familyFromId(id) {
   if (id.startsWith("colorblind")) return "Colorblind";
   if (id.startsWith("sentinel")) return "Sentinel";
   if (id.startsWith("paper-white") || id.startsWith("paper")) return "Paper";
-  if (id.startsWith("first-light") || id.startsWith("high-noon") || id.startsWith("golden-hour") || id.startsWith("midnight-oil")) return "Circadian";
-  if (id.startsWith("focus") || id.startsWith("spectrum") || id.startsWith("zen")) return "Cognitive Load";
-  if (id.startsWith("rustacean") || id.startsWith("pythonic") || id.startsWith("webflow") || id.startsWith("data-pipeline")) return "Language-Optimized";
-  if (id.startsWith("redacted") || id.startsWith("audit-trail")) return "Security";
-  if (id.startsWith("aurora") || id.startsWith("solstice") || id.startsWith("harvest") || id.startsWith("bloom")) return "Seasonal";
+  if (id.startsWith("focus") || id.startsWith("zen")) return "Cognitive Load";
+  if (id.startsWith("redacted")) return "Security";
   return "NexQL";
 }
 

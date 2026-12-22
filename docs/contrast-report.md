@@ -18,24 +18,24 @@ Translucent colours are painted over the editor background first. The build alre
 
 ## Summary
 
-- Themes: 41. Pairs measured: 287. Pairs below 4.5:1: 40.
-- Below the bar, by pair: comments 35, error 5.
+- Themes: 27. Pairs measured: 189. Pairs below 4.5:1: 25.
+- Below the bar, by pair: error 4, comments 21.
 - Comments are dimmed on purpose in most editors, so a low comment ratio is a design choice to confirm, not automatically a defect. A comment under about 3:1 is hard to read on a dim screen.
 
 ## Ten weakest pairs
 
 | # | Theme | Pair | Ratio | Foreground | Background |
 | ---: | --- | --- | ---: | --- | --- |
-| 1 | NexQL Midnight Oil | comments | 2.22 | `#444950` | `#05070a` |
-| 2 | NexQL First Light | comments | 2.96 | `#9e9088` | `#fcfaf7` |
-| 3 | NexQL Zen | error | 3.00 | `#8f4f58` | `#141416` |
-| 4 | NexQL Ember Day | error | 3.01 | `#e06c5c` | `#faf6ee` |
-| 5 | NexQL Zen | comments | 3.02 | `#626264` | `#141416` |
-| 6 | NexQL Sage Day | comments | 3.03 | `#868e7f` | `#f0f3ec` |
-| 7 | NexQL Redacted | comments | 3.03 | `#586069` | `#0b0e14` |
-| 8 | NexQL Break of Dawn | comments | 3.03 | `#8c89a1` | `#f4f1fa` |
-| 9 | NexQL Bloom | comments | 3.03 | `#a68996` | `#fdf9fb` |
-| 10 | NexQL Webflow | comments | 3.14 | `#60607a` | `#0f0f14` |
+| 1 | NexQL Zen | error | 3.00 | `#8f4f58` | `#141416` |
+| 2 | NexQL Ember Day | error | 3.01 | `#e06c5c` | `#faf6ee` |
+| 3 | NexQL Zen | comments | 3.02 | `#626264` | `#141416` |
+| 4 | NexQL Sage Day | comments | 3.03 | `#868e7f` | `#f0f3ec` |
+| 5 | NexQL Redacted | comments | 3.03 | `#586069` | `#0b0e14` |
+| 6 | NexQL Break of Dawn | comments | 3.03 | `#8c89a1` | `#f4f1fa` |
+| 7 | NexQL Mute Dark | comments | 3.28 | `#586674` | `#0b0e14` |
+| 8 | NexQL Sentinel Prod | comments | 3.28 | `#586674` | `#0b0e14` |
+| 9 | NexQL Sentinel Staging | comments | 3.28 | `#586674` | `#0b0e14` |
+| 10 | NexQL Sentinel Dev | comments | 3.28 | `#586674` | `#0b0e14` |
 
 ## Every theme, weakest first
 
@@ -43,40 +43,26 @@ Lowest is the weakest of the seven pairs. Values under 4.5 are marked with an as
 
 | Theme | Type | Lowest | Weakest pair | Editor text | Comments | Selection | Error | Read | Write | Admin |
 | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| NexQL Midnight Oil | dark | 2.22* | comments | 9.87 | 2.22* | 8.12 | 5.76 | 6.98 | 9.38 | 5.76 |
-| NexQL First Light | light | 2.96* | comments | 11.88 | 2.96* | 10.15 | 4.86 | 4.52 | 4.54 | 4.86 |
 | NexQL Zen | dark | 3.00* | error | 6.87 | 3.02* | 5.05 | 3.00* | 4.88 | 4.55 | 4.52 |
 | NexQL Ember Day | light | 3.01* | error | 11.62 | 3.62* | 10.19 | 3.01* | 4.55 | 4.55 | 4.56 |
 | NexQL Sage Day | light | 3.03* | comments | 13.00 | 3.03* | 9.48 | 4.99 | 4.77 | 4.55 | 4.99 |
 | NexQL Redacted | dark | 3.03* | comments | 7.39 | 3.03* | 5.82 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Break of Dawn | light | 3.03* | comments | 13.59 | 3.03* | 9.55 | 5.05 | 4.79 | 4.50 | 5.05 |
-| NexQL Bloom | light | 3.03* | comments | 12.64 | 3.03* | 10.06 | 4.77 | 4.51 | 4.55 | 4.77 |
-| NexQL Webflow | dark | 3.14* | comments | 10.71 | 3.14* | 8.44 | 5.48 | 8.08 | 12.50 | 5.48 |
-| NexQL Harvest | dark | 3.25* | comments | 11.06 | 3.25* | 8.99 | 3.50* | 4.68 | 7.25 | 4.50 |
 | NexQL Mute Dark | dark | 3.28* | comments | 16.35 | 3.28* | 9.94 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Sentinel Prod | dark | 3.28* | comments | 16.35 | 3.28* | 9.94 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Sentinel Staging | dark | 3.28* | comments | 16.35 | 3.28* | 9.94 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Sentinel Dev | dark | 3.28* | comments | 16.35 | 3.28* | 9.94 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Focus | dark | 3.28* | comments | 12.52 | 3.28* | 7.61 | 6.01 | 12.87 | 10.11 | 6.01 |
 | NexQL Postgres Homage Dark | dark | 3.30* | comments | 14.08 | 3.30* | 9.64 | 5.81 | 6.34 | 7.38 | 5.81 |
-| NexQL Spectrum | dark | 3.35* | comments | 14.56 | 3.35* | 11.53 | 5.39 | 14.49 | 10.03 | 5.39 |
-| NexQL Data Pipeline | dark | 3.48* | comments | 11.40 | 3.48* | 7.49 | 5.30 | 9.28 | 8.57 | 5.30 |
 | NexQL OLED Dark | dark | 3.57* | comments | 17.77 | 3.57* | 11.59 | 6.53 | 14.00 | 10.99 | 6.53 |
 | NexQL Drift Dark | dark | 3.60* | comments | 13.19 | 3.60* | 8.76 | 6.16 | 8.50 | 8.82 | 6.16 |
 | NexQL Postgres Homage Day | light | 3.63* | comments | 13.42 | 3.63* | 9.43 | 4.26* | 4.54 | 4.52 | 4.54 |
 | NexQL Drift Day | light | 3.66* | comments | 12.87 | 3.66* | 10.37 | 3.68* | 4.53 | 4.54 | 4.51 |
 | NexQL Sage at Night | dark | 3.78* | comments | 14.17 | 3.78* | 8.84 | 6.37 | 9.26 | 9.47 | 6.37 |
-| NexQL Rustacean | dark | 3.80* | comments | 12.45 | 3.80* | 9.36 | 5.09 | 8.64 | 8.93 | 5.09 |
-| NexQL Golden Hour | dark | 3.84* | comments | 13.10 | 3.84* | 9.33 | 5.25 | 9.31 | 7.03 | 5.25 |
-| NexQL Audit Trail | dark | 3.90* | comments | 15.57 | 3.90* | 8.77 | 5.12 | 11.81 | 15.97 | 5.12 |
 | NexQL Ember Dark | dark | 4.10* | comments | 13.32 | 4.10* | 8.14 | 5.79 | 8.66 | 8.74 | 5.79 |
-| NexQL Aurora | dark | 4.12* | comments | 13.39 | 4.12* | 9.06 | 5.84 | 11.67 | 13.96 | 5.84 |
 | NexQL Sentinel Prod Light | light | 4.19* | comments | 14.88 | 4.19* | 11.23 | 5.27 | 5.00 | 4.55 | 5.27 |
 | NexQL Sentinel Staging Light | light | 4.19* | comments | 14.88 | 4.19* | 11.23 | 5.27 | 5.00 | 4.55 | 5.27 |
 | NexQL Sentinel Dev Light | light | 4.19* | comments | 14.88 | 4.19* | 11.23 | 5.27 | 5.00 | 4.55 | 5.27 |
-| NexQL Pythonic | dark | 4.26* | comments | 13.32 | 4.26* | 9.08 | 5.06 | 8.57 | 11.94 | 5.06 |
-| NexQL High Noon | light | 4.29* | comments | 17.40 | 4.29* | 12.99 | 5.89 | 5.14 | 4.52 | 5.89 |
-| NexQL Solstice | dark | 4.37* | comments | 13.88 | 4.37* | 7.50 | 5.17 | 10.99 | 12.99 | 5.17 |
 | NexQL Paper White | light | 4.48* | comments | 18.88 | 4.48* | 15.57 | 5.89 | 5.14 | 4.55 | 5.89 |
 | NexQL Colorblind Light | light | 4.81 | comments | 16.22 | 4.81 | 12.11 | 8.43 | 7.78 | 5.03 | 8.43 |
 | NexQL Claudy Day | light | 4.86 | mode read | 16.68 | 5.45 | 12.93 | 5.34 | 4.86 | 5.18 | 5.34 |

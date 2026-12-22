@@ -10,7 +10,7 @@
   <strong><a href="https://nexql.astrx.dev/">••• NexQL DB Extension for VS Code</a></strong>
 </p>
 
-**NexQL Themes** — a VS Code color-theme family for database work and everyday coding. 41 scenario-anchored variants: dark, light, OLED, high contrast, colorblind-friendly, homage, environment and more. Most share one design language: quiet keywords, readable data, and an error color kept out of syntax.
+**NexQL Themes** — a VS Code color-theme family for database work and everyday coding. 27 scenario-anchored variants: dark, light, OLED, high contrast, colorblind-friendly, homage, environment and more. Most share one design language: quiet keywords, readable data, and an error color kept out of syntax.
 
 Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ric-v.nexql-themes) or [Open VSX](https://open-vsx.org/extension/ric-v/nexql-themes), then `Preferences: Color Theme` → pick any **NexQL** theme.
 
@@ -50,9 +50,9 @@ The logo — a glowing **N** woven from fiber-optic strands over a dark IDE canv
 
 | Principle | Definition |
 | --- | --- |
-| **Quiet keywords** | High-frequency tokens (keywords, operators, punctuation) stay desaturated in the core themes. A few themes, such as Spectrum and Bloom, are vivid on purpose. |
+| **Quiet keywords** | High-frequency tokens (keywords, operators, punctuation) stay desaturated in the core themes. |
 | **Spectrum in code only** | The ribbon runs through the editor: cool structure (keywords, functions) → warm data (strings, numbers). Chrome stays calm; color lives in tokens. |
-| **A separate error color** | Each theme has its own error color, usually a red or pink, such as `#FF4D6D` in Mute Dark and magenta `#E85FBF` in Drift Dark. It is not used for syntax, except in Aurora, where types share it. |
+| **A separate error color** | Each theme has its own error color, usually a red or pink, such as `#FF4D6D` in Mute Dark and magenta `#E85FBF` in Drift Dark. It is not used for syntax. |
 | **Frequency ∝ inverse saturation** | The more often a token appears, the quieter its color. Rare constructs (types, errors) may be brighter or more saturated. |
 | **Scenario-anchored variants** | Each theme answers a real context — cool navy (`Mute`), OLED black, long-session warmth (`Ember`), warm daily dark (`Drift`), light parchment (`Break of Dawn`), Postgres homage, sage pair — without breaking the shared rules above. |
 
@@ -98,23 +98,9 @@ Applies to **NexQL Mute Dark** and close dark variants; light themes remap the s
 | NexQL Sentinel Prod Light | light | Light theme with red status, title and activity bars, for production |
 | NexQL Sentinel Staging Light | light | Light theme with yellow bars, for staging |
 | NexQL Sentinel Dev Light | light | Light theme with blue bars, for development |
-| NexQL First Light | light | Soft cream with coral functions. Outside the standard |
-| NexQL High Noon | light | Bright white, close to Paper White. Outside the standard |
-| NexQL Golden Hour | dark | Warm brown, close to Ember Dark. Outside the standard |
-| NexQL Midnight Oil | dark | Very dim colors on blue-black. Outside the standard |
 | NexQL Focus | dark | Gray code; only strings, numbers and errors have color |
-| NexQL Spectrum | dark | Vivid pink, cyan and green. Outside the standard |
 | NexQL Zen | dark | Grayscale syntax |
-| NexQL Rustacean | dark | Rust orange on brown-black. Outside the standard |
-| NexQL Pythonic | dark | Blue keywords and yellow functions on green-black. Outside the standard |
-| NexQL Webflow | dark | Indigo keywords, teal functions, lime strings. Outside the standard |
-| NexQL Data Pipeline | dark | Teal keywords, amber types, green strings. Outside the standard |
 | NexQL Redacted | dark | Strings and numbers blend into the background. See the note below |
-| NexQL Audit Trail | dark | Cyan, yellow and orange signal colors on near-black. Outside the standard |
-| NexQL Aurora | dark | Green, blue and violet on deep purple. Outside the standard |
-| NexQL Solstice | dark | Icy cyan with orange functions. Outside the standard |
-| NexQL Harvest | dark | Burnt orange and olive on brown-black. Outside the standard |
-| NexQL Bloom | light | Pink and violet on off-white. Outside the standard |
 
 **Redacted is not a security feature.** It draws strings and numbers in almost the same color as the background, so they are hard to read over your shoulder or on a shared screen. The text is still in the file, and selecting, copying or switching themes shows it.
 
@@ -154,7 +140,7 @@ For high contrast, set `workbench.preferredHighContrastLightColorTheme` and `wor
 
 ### Our standard
 
-Every build checks each theme. In all themes except the 14 listed below:
+Every build checks each theme:
 
 - Text meets a contrast of 4.5:1. Comments, line numbers, suggested text and warnings meet 3:1. In the two Contrast themes, code and comments meet 7:1.
 - Redacted hides strings and numbers on purpose, so those are exempt.
@@ -166,11 +152,11 @@ What you can count on from 1.0:
 - **A theme is only removed in a major version,** and only after an earlier release has announced it.
 - **Colors may be corrected in minor versions,** for example to make text easier to read.
 
-### Themes outside the standard
+### Removed in 1.0
 
-These 14 themes have text below the contrast limits or look much like another theme. They still work, but a later major version may remove them. To switch, put the line for your theme in `settings.json`:
+Version 1.0 removed 14 themes. If you used one, VS Code switches to its default theme after the update. To get the closest NexQL theme, put the line for your old theme in `settings.json`:
 
-| Theme | Closest theme in the standard | Line for `settings.json` |
+| Theme | Closest theme now | Line for `settings.json` |
 | --- | --- | --- |
 | NexQL First Light | NexQL Ember Day | `"workbench.colorTheme": "NexQL Ember Day"` |
 | NexQL High Noon | NexQL Paper White | `"workbench.colorTheme": "NexQL Paper White"` |
@@ -186,6 +172,8 @@ These 14 themes have text below the contrast limits or look much like another th
 | NexQL Solstice | NexQL Claudy Night | `"workbench.colorTheme": "NexQL Claudy Night"` |
 | NexQL Harvest | NexQL Ember Dark | `"workbench.colorTheme": "NexQL Ember Dark"` |
 | NexQL Bloom | NexQL Drift Day | `"workbench.colorTheme": "NexQL Drift Day"` |
+
+If you had set the old theme for light or dark mode, change its name in `workbench.preferredLightColorTheme` or `workbench.preferredDarkColorTheme` too. Overrides under `"[NexQL …]"` in `workbench.colorCustomizations` need the new name as well.
 
 ## NexQL extension colors
 
@@ -208,9 +196,9 @@ Press **F5** → **Launch NexQL Theme Extension**, then `Preferences: Color Them
 ## Architecture
 
 ```
-src/directions/               the 41 theme specs (one DirectionSpec each); the generator writes themes/*.json from them
+src/directions/               the 27 theme specs (one DirectionSpec each); the generator writes themes/*.json from them
 src/static-themes.mjs         registry for hand-authored themes (currently empty)
-src/retired.mjs               themes outside the standard, with replacements
+src/retired.mjs               removed themes, with replacements
 src/theme-ids.lock.json       ids, paths and uiTheme that must not change
 src/theme-quality.mjs         contrast and color-separation measurements
 src/site/parse-theme-summary.mjs  summary parser the website's sync imports

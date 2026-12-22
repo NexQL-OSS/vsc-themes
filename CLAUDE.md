@@ -27,7 +27,7 @@ Consequences:
 - Do **not** hand-edit `contributes.themes` in `package.json` — it is regenerated. Register themes in `static-themes.mjs` / `directions/index.mjs` instead.
 - Hand edits to `themes/*.json` are lost. Rules that do not fit the shared builder go in the spec: `workbenchOverrides` (colors), `tokenOverrides` (syntax rules, appended last) and `semanticOverrides`.
 - `settingsId` becomes `id` in `package.json`. VS Code saves it in user settings, so never change it, the file path or `uiTheme` of a shipped theme. `src/theme-ids.lock.json` holds all three and `npm run check` compares them. The spec's `id` (for example `nexql-mute-dark`) is only a slug for the website and Desktop.
-- Two theme classes: **DIRECTIONS** (generated from a `DirectionSpec` in `src/directions/`) and **STATIC_THEMES** (hand-authored JSON, listed but not regenerated). All 41 current themes are DIRECTIONS; STATIC_THEMES is empty.
+- Two theme classes: **DIRECTIONS** (generated from a `DirectionSpec` in `src/directions/`) and **STATIC_THEMES** (hand-authored JSON, listed but not regenerated). All 27 current themes are DIRECTIONS; STATIC_THEMES is empty.
 
 ## Validation rules (enforced by `validate`, fails the build)
 
@@ -42,7 +42,7 @@ Consequences:
 - Color checks fail too: contrast, type/keyword distance, unknown color keys, near-duplicate themes, and the distance between the Sentinel bars. Only red against green in diffs and prod/dev colors is a warning, except in the Colorblind pair.
 - `quality-baseline.json` may list only those warnings and failures of themes in `src/retired.mjs`. After fixing one, run `npm run check -- --update-baseline`; the gate rejects anything else in it.
 - `src/vscode-color-ids.json` is VS Code's own list of color ids for the version it names. Update it by hand.
-- Themes outside the standard are in `src/retired.mjs`. Removing one takes a major version, and its row stays there; the README and changelog tables must match it.
+- Removed themes are in `src/retired.mjs`. Removing another takes a major version and a row there; the README and changelog tables must match it.
 - New workbench keys go in `src/preview-workbench.mjs`, derived from palette fields. `readable()` moves a color in lightness only as far as its contrast target needs.
 
 ## Website

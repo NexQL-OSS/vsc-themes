@@ -1,7 +1,7 @@
 {
   "name": "nexql-themes",
   "displayName": "NexQL Themes",
-  "description": "41 NexQL color themes for SQL and everyday code: dark, light, high contrast, colorblind-friendly and production/staging/development sets.",
+  "description": "27 NexQL color themes for SQL and everyday code: dark, light, high contrast, colorblind-friendly and production/staging/development sets.",
   "version": "1.0.0",
   "publisher": "ric-v",
   "repository": {
@@ -178,40 +178,10 @@
         "path": "./themes/nexql-sentinel-dev-light-color-theme.json"
       },
       {
-        "id": "NexQL First Light",
-        "label": "NexQL First Light",
-        "uiTheme": "vs",
-        "path": "./themes/nexql-first-light-color-theme.json"
-      },
-      {
-        "id": "NexQL High Noon",
-        "label": "NexQL High Noon",
-        "uiTheme": "vs",
-        "path": "./themes/nexql-high-noon-color-theme.json"
-      },
-      {
-        "id": "NexQL Golden Hour",
-        "label": "NexQL Golden Hour",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-golden-hour-color-theme.json"
-      },
-      {
-        "id": "NexQL Midnight Oil",
-        "label": "NexQL Midnight Oil",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-midnight-oil-color-theme.json"
-      },
-      {
         "id": "NexQL Focus",
         "label": "NexQL Focus",
         "uiTheme": "vs-dark",
         "path": "./themes/nexql-focus-color-theme.json"
-      },
-      {
-        "id": "NexQL Spectrum",
-        "label": "NexQL Spectrum",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-spectrum-color-theme.json"
       },
       {
         "id": "NexQL Zen",
@@ -220,64 +190,10 @@
         "path": "./themes/nexql-zen-color-theme.json"
       },
       {
-        "id": "NexQL Rustacean",
-        "label": "NexQL Rustacean",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-rustacean-color-theme.json"
-      },
-      {
-        "id": "NexQL Pythonic",
-        "label": "NexQL Pythonic",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-pythonic-color-theme.json"
-      },
-      {
-        "id": "NexQL Webflow",
-        "label": "NexQL Webflow",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-webflow-color-theme.json"
-      },
-      {
-        "id": "NexQL Data Pipeline",
-        "label": "NexQL Data Pipeline",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-data-pipeline-color-theme.json"
-      },
-      {
         "id": "NexQL Redacted",
         "label": "NexQL Redacted",
         "uiTheme": "vs-dark",
         "path": "./themes/nexql-redacted-color-theme.json"
-      },
-      {
-        "id": "NexQL Audit Trail",
-        "label": "NexQL Audit Trail",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-audit-trail-color-theme.json"
-      },
-      {
-        "id": "NexQL Aurora",
-        "label": "NexQL Aurora",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-aurora-color-theme.json"
-      },
-      {
-        "id": "NexQL Solstice",
-        "label": "NexQL Solstice",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-solstice-color-theme.json"
-      },
-      {
-        "id": "NexQL Harvest",
-        "label": "NexQL Harvest",
-        "uiTheme": "vs-dark",
-        "path": "./themes/nexql-harvest-color-theme.json"
-      },
-      {
-        "id": "NexQL Bloom",
-        "label": "NexQL Bloom",
-        "uiTheme": "vs",
-        "path": "./themes/nexql-bloom-color-theme.json"
       },
       {
         "id": "NexQL Colorblind Dark",
