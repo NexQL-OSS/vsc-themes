@@ -1,8 +1,8 @@
 {
   "name": "nexql-themes",
   "displayName": "NexQL Themes",
-  "description": "39 NexQL color themes for SQL and everyday code: dark, light, high contrast and production/staging/development sets.",
-  "version": "0.2.0",
+  "description": "41 NexQL color themes for SQL and everyday code: dark, light, high contrast, colorblind-friendly and production/staging/development sets.",
+  "version": "1.0.0",
   "publisher": "ric-v",
   "repository": {
     "type": "git",
@@ -20,6 +20,8 @@
     "theme",
     "dark theme",
     "light theme",
+    "high contrast",
+    "colorblind",
     "preview",
     "postgresql",
     "sql",

@@ -1,5 +1,6 @@
 /**
- * Themes that leave in 1.0.0, each with the closest theme that stays.
+ * Themes outside the contrast standard, each with the closest theme in it.
+ * A theme on this list may be removed in a major version; its row stays here.
  * Both fields are the ids VS Code saves in user settings. Desktop reads this
  * list too, so keep the export stable.
  *
