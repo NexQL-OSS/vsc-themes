@@ -34,6 +34,13 @@
     "workspace",
     "ui"
   ],
+  "files": [
+    "themes/*-color-theme.json",
+    "nexql-theme-logo.png",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
   "contributes": {
     "themes": [
       {
@@ -277,6 +284,7 @@
     "validate": "node scripts/validate-themes.mjs",
     "compile": "npm run generate && npm run validate",
     "vscode:prepublish": "npm run compile",
-    "watch": "npm run compile"
+    "watch": "npm run compile",
+    "check": "node scripts/quality-gate.mjs"
   }
 }
