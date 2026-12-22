@@ -6,16 +6,20 @@ on:
       - main
 
 permissions:
-  contents: write
+  contents: read
 
 env:
-  VSCE_VERSION: '2.24.0'
+  VSCE_VERSION: '4.1.1'
+  OVSX_VERSION: '1.5.0'
 
 jobs:
   publish:
     # PR merges land as push to main on the upstream repo; tags from forks are not transferred.
     if: github.event.repository.fork == false
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # tag and GitHub Release
+      id-token: write # sign in to both registries without stored tokens
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +28,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Detect version bump
         id: version
@@ -44,23 +48,24 @@ jobs:
             exit 0
           fi
 
-          if git rev-parse HEAD~1 >/dev/null 2>&1; then
-            PREVIOUS=$(git show HEAD~1:package.json | node -p "JSON.parse(require('fs').readFileSync(0,'utf8')).version")
-            if [ "$CURRENT" = "$PREVIOUS" ]; then
+          # Compare with the last release, not the last commit: the bump may be
+          # anywhere in the push.
+          LATEST=$(git tag --list 'v[0-9]*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -1 || true)
+          if [ -n "$LATEST" ]; then
+            NEWEST=$(printf '%s\n%s\n' "${LATEST#v}" "$CURRENT" | sort -V | tail -1)
+            if [ "$NEWEST" != "$CURRENT" ]; then
               echo "skip=true" >> "$GITHUB_OUTPUT"
-              echo "package.json version unchanged ($CURRENT) — skipping publish."
+              echo "::warning::package.json has ${CURRENT}, older than ${LATEST} — skipping publish."
               exit 0
             fi
-            echo "Version bumped: ${PREVIOUS} → ${CURRENT}"
-          else
-            echo "First commit on main — publishing ${CURRENT}."
           fi
+          echo "Publishing ${CURRENT} (last release: ${LATEST:-none})."
 
           echo "skip=false" >> "$GITHUB_OUTPUT"
 
-      - name: Build
+      - name: Check
         if: steps.version.outputs.skip != 'true'
-        run: npm run vscode:prepublish
+        run: npm run check
 
       - name: Package extension
         if: steps.version.outputs.skip != 'true'
@@ -74,18 +79,20 @@ jobs:
           path: '*.vsix'
           retention-days: 90
 
+      # --skip-duplicate lets a re-run finish a release that reached only one registry.
       - name: Publish to VS Code Marketplace
         if: steps.version.outputs.skip != 'true'
         run: |
-          npx -y "@vscode/vsce@${VSCE_VERSION}" publish \
+          npx -y "@vscode/vsce@${VSCE_VERSION}" publish --oidc \
             --packagePath "${{ steps.version.outputs.vsix_file }}" \
-            -p "${{ secrets.VSCE_PAT }}"
+            --skip-duplicate
 
       - name: Publish to Open VSX Registry
         if: steps.version.outputs.skip != 'true'
         run: |
-          npx -y ovsx publish "${{ steps.version.outputs.vsix_file }}" \
-            -p "${{ secrets.OVSX_PAT }}"
+          npx -y "ovsx@${OVSX_VERSION}" publish "${{ steps.version.outputs.vsix_file }}" \
+            --trusted-publishing \
+            --skip-duplicate
 
       - name: Create GitHub Release
         if: steps.version.outputs.skip != 'true'

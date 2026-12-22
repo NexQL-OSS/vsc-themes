@@ -1,8 +1,8 @@
 {
   "name": "nexql-themes",
   "displayName": "NexQL Themes",
-  "description": "NexQL theme family — scenario-anchored variants (quiet keywords, disciplined spectrum, one reserved accent).",
-  "version": "0.1.1",
+  "description": "39 NexQL color themes for SQL and everyday code: dark, light, high contrast and production/staging/development sets.",
+  "version": "0.2.0",
   "publisher": "ric-v",
   "repository": {
     "type": "git",

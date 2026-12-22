@@ -4,15 +4,46 @@ All notable changes to NexQL Themes are documented in this file.
 
 ## Unreleased
 
-- The themes website moved to the NexQL website repo (NexQL-OSS/website): it is served at `nexql.astrx.dev/themes` and the old `nexql-themes.astrx.dev` host redirects there. This repo no longer builds or deploys a site; the website's `npm run sync:themes` reads `themes/*.json`, `DIRECTIONS` and `src/site/parse-theme-summary.mjs` from here, so those exports stay stable.
-- Links now point at the NexQL-OSS organisation (repository URL and release hint) and at the unified `nexql.astrx.dev` site instead of the old `nexql-mcp` and `nexql-themes` hosts.
-- Docs: `CLAUDE.md` and the README architecture section no longer describe the removed Astro `site/` project or "11 hand-authored themes" (all 39 themes are generated from `src/directions/`).
-- Added `docs/contrast-report.md` and the `scripts/contrast-report.mjs` generator: the lowest WCAG contrast per theme among editor text, comments, selection, errors and the three `nexql.mode.*` colours. Report only; no colour changed.
-- Every theme now emits the NexQL extension brand colors, derived from its own palette: `nexql.accent`, `nexql.accentForeground`, `nexql.ribbon.{blue,indigo,purple,magenta,orange,amber}`, `nexql.mode.{read,write,admin}`, `postgres.envProd`, `postgres.envStaging`, `postgres.envDev`. Accent and mode colors are validated against the editor background (WCAG AA).
+## 0.2.0
+
+- Every theme now has a permanent id. Your selected theme and per-theme overrides carry over.
+- Themes now set the NexQL extension's accent, ribbon, mode and environment colors (`nexql.*` and `postgres.env*`), so its UI matches the active theme. Earlier versions never published these colors.
+- SQL data types have their own color instead of sharing the keyword color, and quoted identifiers such as `"Order"` no longer look like strings. MySQL files that use double quotes for text show that text in the identifier color.
+- More readable text in Ember Day, Drift Day, Zen, Redacted, Sage Day, Focus, Paper White, Claudy Day, Break of Dawn and Postgres Homage Dark. Ember Day and Drift Day change the most. Both Contrast themes now meet 7:1 for SQL colors and comments.
+- Code blocks, links and usage gauges now use theme colors in all themes.
+- Smaller download: source and build files are no longer included.
+- The README now lists all 39 themes and says plainly that Redacted is not a security feature.
+- The themes website moved to <https://nexql.astrx.dev/themes>. The old address redirects there.
+
+### Leaving in 1.0
+
+These 14 themes will be removed in 1.0.0:
+
+| Theme | Closest theme that stays |
+| --- | --- |
+| NexQL First Light | NexQL Ember Day |
+| NexQL High Noon | NexQL Paper White |
+| NexQL Golden Hour | NexQL Ember Dark |
+| NexQL Midnight Oil | NexQL Zen |
+| NexQL Spectrum | NexQL Drift Dark |
+| NexQL Rustacean | NexQL Ember Dark |
+| NexQL Pythonic | NexQL Sage at Night |
+| NexQL Webflow | NexQL Postgres Homage Dark |
+| NexQL Data Pipeline | NexQL Zen |
+| NexQL Audit Trail | NexQL Focus |
+| NexQL Aurora | NexQL Sage at Night |
+| NexQL Solstice | NexQL Claudy Night |
+| NexQL Harvest | NexQL Ember Dark |
+| NexQL Bloom | NexQL Drift Day |
+
+## 0.1.1
+
+- Colors for more of the VS Code interface: debugger, settings, notebooks, merge conflicts, testing and git decorations.
+- Syntax rules for more languages: HTML, CSS, JSX, Markdown and diffs, among others.
 
 ## 0.1.0
 
-Initial public release — **11 hand-authored themes** with scenario-anchored names, `NexQL` prefix in the picker, and a shared design language: quiet keywords, disciplined spectrum, one reserved accent (magenta for errors only).
+Initial public release: 39 themes. The table lists the **11 original themes**, with scenario-anchored names, `NexQL` prefix in the picker, and a shared design language: quiet keywords, disciplined spectrum, one reserved accent for errors.
 
 ### Themes
 
@@ -33,7 +64,7 @@ Initial public release — **11 hand-authored themes** with scenario-anchored na
 ### Design
 
 - Calm syntax hierarchy — quiet indigo-gray keywords, merged data amber, desaturated scan colors.
-- Magenta (`#E85FBF`) reserved for errors only; never used in high-frequency syntax.
+- A separate error color in each theme, not used for syntax. In Drift Dark it is magenta (`#E85FBF`).
 - ~120 curated workbench keys per theme; SQL-first token rules with semantic token coverage.
 - WCAG contrast validation on critical foreground/background pairs at compile time.
 

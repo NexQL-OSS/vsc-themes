@@ -1,10 +1,9 @@
-.PHONY: all clean install build validate package package-dry-run watch debug open git-tag publish publish-vsx publish-ovsx help
+.PHONY: all clean install build validate package package-dry-run watch debug open git-tag check help
 
 # Variables
 NODE_BIN := node
 NPM_BIN := npm
-VSCE_CMD := npx -y @vscode/vsce@2.24.0
-OVSX_CMD := npx -y ovsx
+VSCE_CMD := npx -y @vscode/vsce@4.1.1
 VSCODE ?= code
 
 EXTENSION_NAME := $(shell $(NODE_BIN) -p "require('./package.json').name")
@@ -26,13 +25,11 @@ help:
 		'  validate        Run theme manifest validation' \
 		'  package         Create a VS Code extension package (.vsix)' \
 		'  package-dry-run Inspect the files that would be packaged' \
-		'  publish         Publish .vsix to VS Code Marketplace and Open VSX' \
-		'  publish-vsx     Publish .vsix to VS Code Marketplace only' \
-		'  publish-ovsx    Publish .vsix to Open VSX Registry only' \
+		'  check           Run the quality gate that pull requests must pass' \
 		'  watch           Re-run validation (no compile step for themes)' \
 		'  debug           Launch Extension Development Host via CLI' \
 		'  open            Open the workspace in VS Code' \
-		'  git-tag         Interactive semver bump, commit, and push (CI publishes on upstream merge)' \
+		'  git-tag         Interactive semver bump, commit, and push (CI publishes from main)' \
 		'' \
 		'Development:' \
 		'  Press F5 in VS Code ("Run Extension") to test without packaging.'
@@ -53,22 +50,10 @@ package: build
 	$(VSCE_CMD) package
 
 package-dry-run:
-	npm pack --dry-run
+	$(VSCE_CMD) ls
 
-publish-vsx: package
-	@echo "Publishing $(VSIX_FILE) to VS Code Marketplace..."
-	test -f ./pat || (echo "Error: pat file not found. Create ./pat with your Marketplace PAT." && exit 1)
-	$(VSCE_CMD) publish --packagePath $(VSIX_FILE) -p $(shell cat ./pat)
-	@echo "Successfully published to VS Code Marketplace."
-
-publish-ovsx: package
-	@echo "Publishing $(VSIX_FILE) to Open VSX Registry..."
-	test -f ./pat-open-vsx || (echo "Error: pat-open-vsx file not found. Create ./pat-open-vsx with your Open VSX token." && exit 1)
-	$(OVSX_CMD) publish $(VSIX_FILE) -p $(shell cat ./pat-open-vsx)
-	@echo "Successfully published to Open VSX Registry."
-
-publish: publish-vsx publish-ovsx
-	@echo "Successfully published $(VSIX_FILE) to both registries."
+check:
+	$(NPM_BIN) run check
 
 watch:
 	$(NPM_BIN) run watch
