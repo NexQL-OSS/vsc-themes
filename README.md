@@ -14,6 +14,21 @@
 
 Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ric-v.nexql-themes) or [Open VSX](https://open-vsx.org/extension/ric-v/nexql-themes), then `Preferences: Color Theme` → pick any **NexQL** theme.
 
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/mute-dark.png" alt="A SQL file in NexQL Mute Dark" width="420" /><br />NexQL Mute Dark</td>
+    <td align="center"><img src="docs/screenshots/claudy-day.png" alt="A SQL file in NexQL Claudy Day" width="420" /><br />NexQL Claudy Day</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/drift-dark.png" alt="A SQL file in NexQL Drift Dark" width="420" /><br />NexQL Drift Dark</td>
+    <td align="center"><img src="docs/screenshots/ember-day.png" alt="A SQL file in NexQL Ember Day" width="420" /><br />NexQL Ember Day</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/sentinel-prod.png" alt="A SQL file in NexQL Sentinel Prod" width="420" /><br />NexQL Sentinel Prod</td>
+    <td align="center"><img src="docs/screenshots/contrast-dark.png" alt="A SQL file in NexQL Contrast Dark" width="420" /><br />NexQL Contrast Dark</td>
+  </tr>
+</table>
+
 ## Philosophy
 
 The logo — a glowing **N** woven from fiber-optic strands over a dark IDE canvas — encodes how every theme in the family is meant to feel and behave.

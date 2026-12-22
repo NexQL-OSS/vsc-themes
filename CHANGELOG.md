@@ -8,7 +8,7 @@ All notable changes to NexQL Themes are documented in this file.
 
 - Every theme now has a permanent id. Your selected theme and per-theme overrides carry over.
 - Themes now set the NexQL extension's accent, ribbon, mode and environment colors (`nexql.*` and `postgres.env*`), so its UI matches the active theme. Earlier versions never published these colors.
-- SQL data types have their own color instead of sharing the keyword color, and quoted identifiers such as `"Order"` no longer look like strings. MySQL files that use double quotes for text show that text in the identifier color.
+- SQL data types have their own color instead of sharing the keyword color, and quoted identifiers such as `"Order"` and dotted names such as `o.total` no longer look like strings. In Redacted they are no longer hidden. MySQL files that use double quotes for text show that text in the identifier color.
 - More readable text in Ember Day, Drift Day, Zen, Redacted, Sage Day, Focus, Paper White, Claudy Day, Break of Dawn and Postgres Homage Dark. Ember Day and Drift Day change the most. Both Contrast themes now meet 7:1 for SQL colors and comments.
 - Code blocks, links and usage gauges now use theme colors in all themes.
 - Smaller download: source and build files are no longer included.
