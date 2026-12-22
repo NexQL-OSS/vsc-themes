@@ -1,4 +1,4 @@
-import { contrastRatio, darken, lighten, sortColors, withAlpha } from "./utils.mjs";
+import { contrastRatio, darken, isHighContrast, lighten, sortColors, withAlpha } from "./utils.mjs";
 
 /** NexQL brand ribbon hues (extension defaults). */
 const RIBBON_HUES = {
@@ -35,7 +35,7 @@ function ensureContrast(color, bg, min, isLight) {
 export function buildPreviewWorkbench(direction) {
   const { surfaces: s, accents: a } = direction;
   const brackets = direction.bracketColors ?? [];
-  const isHc = direction.type === "hc";
+  const isHc = isHighContrast(direction.type);
 
   /**
    * Helper to return transparent color for standard themes, or opaque fallback for HC.
@@ -270,11 +270,11 @@ export function buildPreviewWorkbench(direction) {
     "menu.selectionBackground": a.listActive,
     "menu.selectionForeground": a.listActiveFg,
 
-    textLink: a.focus,
-    "textLink.activeForeground": a.focus,
-    textPreformatForeground: s.fg2,
-    textPreformatBackground: s.bg3,
-    textCodeBlockBackground: s.bg2,
+    "textLink.foreground": accent,
+    "textLink.activeForeground": accent,
+    "textPreformat.foreground": ensureContrast(s.fg2, s.bg3, 4.5, isLight),
+    "textPreformat.background": s.bg3,
+    "textCodeBlock.background": s.bg2,
 
     "gitDecoration.addedResourceForeground": a.added,
     "gitDecoration.modifiedResourceForeground": a.modified,
@@ -285,7 +285,6 @@ export function buildPreviewWorkbench(direction) {
     "keybindingLabel.border": s.border1,
 
     // Chat and AI
-    "chat.background": s.bg1,
     "chat.requestBackground": s.bg0,
     "chat.requestBorder": s.border0,
     "chat.slashCommandBackground": alphaColor(a.focus, 0.2, s.bg3),
@@ -325,8 +324,8 @@ export function buildPreviewWorkbench(direction) {
     "radio.inactiveHoverBackground": s.bg3,
     "gauge.errorBackground": alphaColor(a.error, 0.2, s.bg2),
     "gauge.errorForeground": a.error,
-    "gauge.infoBackground": alphaColor(a.focus, 0.2, s.bg2),
-    "gauge.infoForeground": a.focus,
+    "gauge.background": alphaColor(a.focus, 0.2, s.bg2),
+    "gauge.foreground": a.focus,
     "gauge.warningBackground": alphaColor(a.warning, 0.2, s.bg2),
     "gauge.warningForeground": a.warning,
 
@@ -491,7 +490,6 @@ export function buildPreviewWorkbench(direction) {
     "testing.iconQueued": a.warning,
     "testing.iconUnset": s.fg3,
     "testing.runAction": a.success,
-    "testing.message.error.decorationForeground": a.error,
     "testing.message.info.decorationForeground": a.focus,
 
     // Settings editor

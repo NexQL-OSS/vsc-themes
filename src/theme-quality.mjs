@@ -1,5 +1,5 @@
 import { deltaE, over, worstDeltaE } from "./color-math.mjs";
-import { contrastRatio } from "./utils.mjs";
+import { contrastRatio, isHighContrast } from "./utils.mjs";
 
 /** @typedef {{ check: string, value: number, target: number, fg?: string, bg?: string }} Measurement */
 
@@ -55,7 +55,7 @@ export function tokenColor(theme, scope) {
 export function measureContrast(theme) {
   const c = theme.colors;
   const editor = c["editor.background"];
-  const highContrast = theme.type.startsWith("hc");
+  const highContrast = isHighContrast(theme.type);
   const hidden = HIDDEN_ON_PURPOSE.get(theme.name);
   /** @type {Measurement[]} */
   const out = [];

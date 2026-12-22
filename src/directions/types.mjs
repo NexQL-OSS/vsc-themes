@@ -67,7 +67,7 @@
  * @property {string} settingsId Written as `id` in package.json. VS Code saves it in user settings, so it never changes
  * @property {string} filename
  * @property {"vs" | "vs-dark" | "hc-black" | "hc-light"} uiTheme
- * @property {"light" | "dark" | "hc"} type
+ * @property {"light" | "dark" | "hc" | "hcLight"} type High contrast dark is "hc"
  * @property {DirectionSurfaces} surfaces
  * @property {DirectionAccents} accents
  * @property {DirectionSyntax} syntax

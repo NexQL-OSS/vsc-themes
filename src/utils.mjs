@@ -137,3 +137,11 @@ export function sortColors(colors) {
     Object.entries(colors).sort(([a], [b]) => a.localeCompare(b)),
   );
 }
+
+/**
+ * High contrast theme types: "hc" (dark) and "hcLight".
+ * @param {string} type
+ */
+export function isHighContrast(type) {
+  return type === "hc" || type === "hcLight";
+}

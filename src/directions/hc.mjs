@@ -69,7 +69,7 @@ export const HC_DIRECTIONS = [
     settingsId: "NexQL Contrast Light",
     filename: "nexql-contrast-light-color-theme.json",
     uiTheme: "hc-light",
-    type: "hc",
+    type: "hcLight",
     surfaces: {
       bg0: "#FFFFFF",
       bg1: "#FFFFFF",

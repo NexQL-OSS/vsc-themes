@@ -18,7 +18,7 @@ if (!themes.length) {
 
 const seenLabels = new Set();
 const validUiThemes = new Set(["vs", "vs-dark", "hc-black", "hc-light"]);
-const validTypes = new Set(["light", "dark", "hc"]);
+const validTypes = new Set(["light", "dark", "hc", "hcLight"]);
 const HEX_COLOR = /^#([0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
 
 /**
