@@ -31,11 +31,13 @@ async function main() {
   packageJson.contributes = packageJson.contributes ?? {};
   packageJson.contributes.themes = [
     ...DIRECTIONS.map((direction) => ({
+      id: direction.settingsId,
       label: direction.label,
       uiTheme: direction.uiTheme,
       path: `./themes/${direction.filename}`,
     })),
     ...STATIC_THEMES.map((theme) => ({
+      id: theme.settingsId,
       label: theme.label,
       uiTheme: theme.uiTheme,
       path: `./themes/${theme.filename}`,

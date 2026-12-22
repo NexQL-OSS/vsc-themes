@@ -2,6 +2,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-mute-dark",
     "label": "NexQL Mute Dark",
+    "settingsId": "NexQL Mute Dark",
     "filename": "nexql-mute-dark-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -462,6 +463,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-oled-dark",
     "label": "NexQL OLED Dark",
+    "settingsId": "NexQL OLED Dark",
     "filename": "nexql-oled-dark-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -922,6 +924,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-ember-dark",
     "label": "NexQL Ember Dark",
+    "settingsId": "NexQL Ember Dark",
     "filename": "nexql-ember-dark-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -1378,6 +1381,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-drift-dark",
     "label": "NexQL Drift Dark",
+    "settingsId": "NexQL Drift Dark",
     "filename": "nexql-drift-dark-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -1833,6 +1837,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-break-of-dawn",
     "label": "NexQL Break of Dawn",
+    "settingsId": "NexQL Break of Dawn",
     "filename": "nexql-break-of-dawn-color-theme.json",
     "uiTheme": "vs",
     "type": "light",
@@ -2289,6 +2294,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-claudy-day",
     "label": "NexQL Claudy Day",
+    "settingsId": "NexQL Claudy Day",
     "filename": "nexql-claudy-day-color-theme.json",
     "uiTheme": "vs",
     "type": "light",
@@ -2765,6 +2771,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-claudy-night",
     "label": "NexQL Claudy Night",
+    "settingsId": "NexQL Claudy Night",
     "filename": "nexql-claudy-night-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -3241,6 +3248,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-postgres-homage-dark",
     "label": "NexQL Postgres Homage Dark",
+    "settingsId": "NexQL Postgres Homage Dark",
     "filename": "nexql-postgres-homage-dark-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -3715,6 +3723,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-postgres-homage-day",
     "label": "NexQL Postgres Homage Day",
+    "settingsId": "NexQL Postgres Homage Day",
     "filename": "nexql-postgres-homage-day-color-theme.json",
     "uiTheme": "vs",
     "type": "light",
@@ -4189,6 +4198,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-sage-day",
     "label": "NexQL Sage Day",
+    "settingsId": "NexQL Sage Day",
     "filename": "nexql-sage-day-color-theme.json",
     "uiTheme": "vs",
     "type": "light",
@@ -4645,6 +4655,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-sage-at-night",
     "label": "NexQL Sage at Night",
+    "settingsId": "NexQL Sage at Night",
     "filename": "nexql-sage-at-night-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -5101,6 +5112,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-sentinel-prod",
     "label": "NexQL Sentinel Prod",
+    "settingsId": "NexQL Sentinel Prod",
     "filename": "nexql-sentinel-prod-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -5561,6 +5573,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-sentinel-staging",
     "label": "NexQL Sentinel Staging",
+    "settingsId": "NexQL Sentinel Staging",
     "filename": "nexql-sentinel-staging-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",
@@ -6021,6 +6034,7 @@ export const DIRECTIONS = [
   {
     "id": "nexql-sentinel-dev",
     "label": "NexQL Sentinel Dev",
+    "settingsId": "NexQL Sentinel Dev",
     "filename": "nexql-sentinel-dev-color-theme.json",
     "uiTheme": "vs-dark",
     "type": "dark",

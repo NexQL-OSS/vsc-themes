@@ -3,6 +3,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-ember-day",
     label: "NexQL Ember Day",
+    settingsId: "NexQL Ember Day",
     filename: "nexql-ember-day-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -59,6 +60,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-drift-day",
     label: "NexQL Drift Day",
+    settingsId: "NexQL Drift Day",
     filename: "nexql-drift-day-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -111,6 +113,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-paper-white",
     label: "NexQL Paper White",
+    settingsId: "NexQL Paper White",
     filename: "nexql-paper-white-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -163,6 +166,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-sentinel-prod-light",
     label: "NexQL Sentinel Prod Light",
+    settingsId: "NexQL Sentinel Prod Light",
     filename: "nexql-sentinel-prod-light-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -219,6 +223,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-sentinel-staging-light",
     label: "NexQL Sentinel Staging Light",
+    settingsId: "NexQL Sentinel Staging Light",
     filename: "nexql-sentinel-staging-light-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -275,6 +280,7 @@ export const LIGHT_DIRECTIONS = [
   {
     id: "nexql-sentinel-dev-light",
     label: "NexQL Sentinel Dev Light",
+    settingsId: "NexQL Sentinel Dev Light",
     filename: "nexql-sentinel-dev-light-color-theme.json",
     uiTheme: "vs",
     type: "light",

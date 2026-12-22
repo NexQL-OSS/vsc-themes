@@ -4,6 +4,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-first-light",
     label: "NexQL First Light",
+    settingsId: "NexQL First Light",
     filename: "nexql-first-light-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -55,6 +56,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-high-noon",
     label: "NexQL High Noon",
+    settingsId: "NexQL High Noon",
     filename: "nexql-high-noon-color-theme.json",
     uiTheme: "vs",
     type: "light",
@@ -106,6 +108,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-golden-hour",
     label: "NexQL Golden Hour",
+    settingsId: "NexQL Golden Hour",
     filename: "nexql-golden-hour-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -157,6 +160,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-midnight-oil",
     label: "NexQL Midnight Oil",
+    settingsId: "NexQL Midnight Oil",
     filename: "nexql-midnight-oil-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -210,6 +214,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-focus",
     label: "NexQL Focus",
+    settingsId: "NexQL Focus",
     filename: "nexql-focus-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -261,6 +266,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-spectrum",
     label: "NexQL Spectrum",
+    settingsId: "NexQL Spectrum",
     filename: "nexql-spectrum-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -312,6 +318,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-zen",
     label: "NexQL Zen",
+    settingsId: "NexQL Zen",
     filename: "nexql-zen-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -365,6 +372,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-rustacean",
     label: "NexQL Rustacean",
+    settingsId: "NexQL Rustacean",
     filename: "nexql-rustacean-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -419,6 +427,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-pythonic",
     label: "NexQL Pythonic",
+    settingsId: "NexQL Pythonic",
     filename: "nexql-pythonic-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -472,6 +481,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-webflow",
     label: "NexQL Webflow",
+    settingsId: "NexQL Webflow",
     filename: "nexql-webflow-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -525,6 +535,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-data-pipeline",
     label: "NexQL Data Pipeline",
+    settingsId: "NexQL Data Pipeline",
     filename: "nexql-data-pipeline-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -579,6 +590,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-redacted",
     label: "NexQL Redacted",
+    settingsId: "NexQL Redacted",
     filename: "nexql-redacted-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -633,6 +645,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-audit-trail",
     label: "NexQL Audit Trail",
+    settingsId: "NexQL Audit Trail",
     filename: "nexql-audit-trail-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -686,6 +699,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-aurora",
     label: "NexQL Aurora",
+    settingsId: "NexQL Aurora",
     filename: "nexql-aurora-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -737,6 +751,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-solstice",
     label: "NexQL Solstice",
+    settingsId: "NexQL Solstice",
     filename: "nexql-solstice-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -788,6 +803,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-harvest",
     label: "NexQL Harvest",
+    settingsId: "NexQL Harvest",
     filename: "nexql-harvest-color-theme.json",
     uiTheme: "vs-dark",
     type: "dark",
@@ -839,6 +855,7 @@ export const CONCEPT_DIRECTIONS = [
   {
     id: "nexql-bloom",
     label: "NexQL Bloom",
+    settingsId: "NexQL Bloom",
     filename: "nexql-bloom-color-theme.json",
     uiTheme: "vs",
     type: "light",

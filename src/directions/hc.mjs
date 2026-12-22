@@ -3,6 +3,7 @@ export const HC_DIRECTIONS = [
   {
     id: "nexql-contrast-dark",
     label: "NexQL Contrast Dark",
+    settingsId: "NexQL Contrast Dark",
     filename: "nexql-contrast-dark-color-theme.json",
     uiTheme: "hc-black",
     type: "hc",
@@ -65,6 +66,7 @@ export const HC_DIRECTIONS = [
   {
     id: "nexql-contrast-light",
     label: "NexQL Contrast Light",
+    settingsId: "NexQL Contrast Light",
     filename: "nexql-contrast-light-color-theme.json",
     uiTheme: "hc-light",
     type: "hc",

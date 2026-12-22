@@ -62,8 +62,9 @@
 
 /**
  * @typedef {object} DirectionSpec
- * @property {string} id
- * @property {string} label
+ * @property {string} id Slug used by the website and Desktop. Not what VS Code saves
+ * @property {string} label Name shown in the theme picker
+ * @property {string} settingsId Written as `id` in package.json. VS Code saves it in user settings, so it never changes
  * @property {string} filename
  * @property {"vs" | "vs-dark" | "hc-black" | "hc-light"} uiTheme
  * @property {"light" | "dark" | "hc"} type
