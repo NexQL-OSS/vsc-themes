@@ -318,6 +318,145 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1C2128",
       "widget.border": "#30363D",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Nil and null literals",
+        "scope": [
+          "constant.language.nil",
+          "constant.language.null",
+          "constant.language.undefined",
+          "source.go constant.language"
+        ],
+        "settings": {
+          "foreground": "#9CB5A8"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#C4A4B8"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "variable.other.member",
+          "variable.other.member.go",
+          "variable.other.field.go",
+          "meta.field.go",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E89870"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E89870",
+      "property.declaration": "#E89870",
+      "property.readonly": "#E89870",
+      "variable.readonly": "#9CB5A8"
     }
   },
   {
@@ -639,6 +778,145 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#101018",
       "widget.border": "#282836",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Nil and null literals",
+        "scope": [
+          "constant.language.nil",
+          "constant.language.null",
+          "constant.language.undefined",
+          "source.go constant.language"
+        ],
+        "settings": {
+          "foreground": "#9CB5A8"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#C4A4B8"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "variable.other.member",
+          "variable.other.member.go",
+          "variable.other.field.go",
+          "meta.field.go",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E89870"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E89870",
+      "property.declaration": "#E89870",
+      "property.readonly": "#E89870",
+      "variable.readonly": "#9CB5A8"
     }
   },
   {
@@ -961,6 +1239,140 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#221D1A",
       "widget.border": "#352D28",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords (quiet tier)",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#A89684"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#A89684"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E0D8CE"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E0D8CE"
+        }
+      },
+      {
+        "name": "Numbers and language constants",
+        "scope": [
+          "constant.numeric",
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#C98A6B"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#D9A86C"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#E8B4B8"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E8B4B8"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#C98A6B"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7AA8E8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E8B4B8",
+      "property.declaration": "#E8B4B8",
+      "property.readonly": "#E8B4B8",
+      "variable.readonly": "#C98A6B"
     }
   },
   {
@@ -1282,6 +1694,140 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1E1E2A",
       "widget.border": "#2E2E3A",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#BC94D6"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#94A8EE"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#D8D6E0"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#D8D6E0"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#C9A8E8"
+        }
+      },
+      {
+        "name": "Numbers and language constants",
+        "scope": [
+          "constant.numeric",
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#E8A44E"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#94A8EE"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#A67BD4"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#E08858"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#9496C8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#C9A8E8",
+      "property.declaration": "#C9A8E8",
+      "property.readonly": "#C9A8E8",
+      "variable.readonly": "#E8A44E"
     }
   },
   {
@@ -1604,6 +2150,140 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#E2DEEF",
       "widget.border": "#C4C0DA",
       "widget.shadow": "#00000026"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords (quiet tier)",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#5456AE"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#5456AE"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#26233A"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#26233A"
+        }
+      },
+      {
+        "name": "Numbers and language constants",
+        "scope": [
+          "constant.numeric",
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#B35A00"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#0B61D6"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#7C24CE"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#7C24CE"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#B35A00"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#0B61D6"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#7C24CE",
+      "property.declaration": "#7C24CE",
+      "property.readonly": "#7C24CE",
+      "variable.readonly": "#B35A00"
     }
   },
   {
@@ -1923,6 +2603,163 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#ECE9DF",
       "widget.border": "#D9D5CC",
       "widget.shadow": "#00000026"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords and storage",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier",
+          "keyword.control",
+          "keyword.operator.word"
+        ],
+        "settings": {
+          "foreground": "#B84A2A"
+        }
+      },
+      {
+        "name": "Punctuation",
+        "scope": [
+          "punctuation",
+          "meta.brace",
+          "meta.group"
+        ],
+        "settings": {
+          "foreground": "#877C70"
+        }
+      },
+      {
+        "name": "Types and classes",
+        "scope": [
+          "entity.name.type",
+          "entity.name.class",
+          "support.type",
+          "support.type.sql",
+          "entity.name.table.sql"
+        ],
+        "settings": {
+          "foreground": "#386290",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Parameters",
+        "scope": [
+          "variable.parameter",
+          "variable.parameter.sql",
+          "meta.function.parameters variable"
+        ],
+        "settings": {
+          "foreground": "#AE6D53"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx",
+          "meta.column.sql",
+          "variable.other.column.sql"
+        ],
+        "settings": {
+          "foreground": "#3A6594"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.other.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#1A1917"
+        }
+      },
+      {
+        "name": "Regexp",
+        "scope": [
+          "string.regexp",
+          "constant.regexp"
+        ],
+        "settings": {
+          "foreground": "#B07C26"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag",
+          "entity.name.tag.jsx",
+          "entity.name.tag.tsx"
+        ],
+        "settings": {
+          "foreground": "#CC5E54"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name",
+          "entity.other.attribute-name.jsx",
+          "entity.other.attribute-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#B46344"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block",
+          "markup.fenced_code"
+        ],
+        "settings": {
+          "foreground": "#2D7F4D"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link",
+          "string.other.link"
+        ],
+        "settings": {
+          "foreground": "#207FDE",
+          "fontStyle": "underline"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "boolean": "#946A1E",
+      "variable.readonly": "#BD5341",
+      "property.readonly": "#3A6594",
+      "member": "#3A6594",
+      "property.declaration": "#3A6594"
     }
   },
   {
@@ -2242,6 +3079,163 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#262420",
       "widget.border": "#4A473F",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords and storage",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier",
+          "keyword.control",
+          "keyword.operator.word"
+        ],
+        "settings": {
+          "foreground": "#E2A48B"
+        }
+      },
+      {
+        "name": "Punctuation",
+        "scope": [
+          "punctuation",
+          "meta.brace",
+          "meta.group"
+        ],
+        "settings": {
+          "foreground": "#C6BDB2"
+        }
+      },
+      {
+        "name": "Types and classes",
+        "scope": [
+          "entity.name.type",
+          "entity.name.class",
+          "support.type",
+          "support.type.sql",
+          "entity.name.table.sql"
+        ],
+        "settings": {
+          "foreground": "#AFCCF8",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Parameters",
+        "scope": [
+          "variable.parameter",
+          "variable.parameter.sql",
+          "meta.function.parameters variable"
+        ],
+        "settings": {
+          "foreground": "#F0CDBA"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx",
+          "meta.column.sql",
+          "variable.other.column.sql"
+        ],
+        "settings": {
+          "foreground": "#F6DDCD"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.other.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#EAE7DF"
+        }
+      },
+      {
+        "name": "Regexp",
+        "scope": [
+          "string.regexp",
+          "constant.regexp"
+        ],
+        "settings": {
+          "foreground": "#FBE7AA"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag",
+          "entity.name.tag.jsx",
+          "entity.name.tag.tsx"
+        ],
+        "settings": {
+          "foreground": "#D9645B"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name",
+          "entity.other.attribute-name.jsx",
+          "entity.other.attribute-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#F6DFC7"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block",
+          "markup.fenced_code"
+        ],
+        "settings": {
+          "foreground": "#B5E6A0"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link",
+          "string.other.link"
+        ],
+        "settings": {
+          "foreground": "#61AAF2",
+          "fontStyle": "underline"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "boolean": "#F4DC90",
+      "variable.readonly": "#FFB19D",
+      "property.readonly": "#F6DDCD",
+      "member": "#F6DDCD",
+      "property.declaration": "#F6DDCD"
     }
   },
   {
@@ -2562,6 +3556,160 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1A2B3D",
       "widget.border": "#243B52",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Punctuation",
+        "scope": [
+          "punctuation",
+          "meta.brace",
+          "meta.group"
+        ],
+        "settings": {
+          "foreground": "#4A6278"
+        }
+      },
+      {
+        "name": "Types and tables",
+        "scope": [
+          "entity.name.type",
+          "entity.name.class",
+          "support.type",
+          "support.type.sql",
+          "entity.name.table.sql",
+          "entity.name.table",
+          "entity.name.schema"
+        ],
+        "settings": {
+          "foreground": "#5A9FD4",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Parameters",
+        "scope": [
+          "variable.parameter",
+          "variable.parameter.sql",
+          "meta.function.parameters variable"
+        ],
+        "settings": {
+          "foreground": "#8A9DB0"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "entity.name.column",
+          "entity.name.column.sql"
+        ],
+        "settings": {
+          "foreground": "#8A9DB0"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.other.sql",
+          "support.variable",
+          "variable.alias"
+        ],
+        "settings": {
+          "foreground": "#EDE8DF"
+        }
+      },
+      {
+        "name": "Strings and data literals",
+        "scope": [
+          "string",
+          "string.quoted.single.sql",
+          "string.quoted.double.sql",
+          "string.quoted",
+          "string.template"
+        ],
+        "settings": {
+          "foreground": "#E5B04A"
+        }
+      },
+      {
+        "name": "Regexp",
+        "scope": [
+          "string.regexp",
+          "constant.regexp"
+        ],
+        "settings": {
+          "foreground": "#F0C05A"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag",
+          "entity.name.tag.jsx",
+          "entity.name.tag.tsx"
+        ],
+        "settings": {
+          "foreground": "#4FAF7A"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name",
+          "entity.other.attribute-name.jsx",
+          "entity.other.attribute-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#6BB3E8"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block",
+          "markup.fenced_code"
+        ],
+        "settings": {
+          "foreground": "#E5B04A"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link",
+          "string.other.link"
+        ],
+        "settings": {
+          "foreground": "#5A9FD4",
+          "fontStyle": "underline"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "boolean": "#D9A032",
+      "variable.readonly": "#F0C05A",
+      "property.readonly": "#8A9DB0",
+      "member": "#8A9DB0",
+      "property.declaration": "#8A9DB0"
     }
   },
   {
@@ -2882,6 +4030,160 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#DDE5EE",
       "widget.border": "#C5D3E2",
       "widget.shadow": "#00000026"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Punctuation",
+        "scope": [
+          "punctuation",
+          "meta.brace",
+          "meta.group"
+        ],
+        "settings": {
+          "foreground": "#6B8499"
+        }
+      },
+      {
+        "name": "Types and tables",
+        "scope": [
+          "entity.name.type",
+          "entity.name.class",
+          "support.type",
+          "support.type.sql",
+          "entity.name.table.sql",
+          "entity.name.table",
+          "entity.name.schema"
+        ],
+        "settings": {
+          "foreground": "#4A8BC2",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Parameters",
+        "scope": [
+          "variable.parameter",
+          "variable.parameter.sql",
+          "meta.function.parameters variable"
+        ],
+        "settings": {
+          "foreground": "#4A6278"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "entity.name.column",
+          "entity.name.column.sql"
+        ],
+        "settings": {
+          "foreground": "#4A6278"
+        }
+      },
+      {
+        "name": "Variables",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.other.sql",
+          "support.variable",
+          "variable.alias"
+        ],
+        "settings": {
+          "foreground": "#1A2B3D"
+        }
+      },
+      {
+        "name": "Strings and data literals",
+        "scope": [
+          "string",
+          "string.quoted.single.sql",
+          "string.quoted.double.sql",
+          "string.quoted",
+          "string.template"
+        ],
+        "settings": {
+          "foreground": "#B8861A"
+        }
+      },
+      {
+        "name": "Regexp",
+        "scope": [
+          "string.regexp",
+          "constant.regexp"
+        ],
+        "settings": {
+          "foreground": "#A67A18"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag",
+          "entity.name.tag.jsx",
+          "entity.name.tag.tsx"
+        ],
+        "settings": {
+          "foreground": "#3D8B62"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name",
+          "entity.other.attribute-name.jsx",
+          "entity.other.attribute-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#336791"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block",
+          "markup.fenced_code"
+        ],
+        "settings": {
+          "foreground": "#B8861A"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link",
+          "string.other.link"
+        ],
+        "settings": {
+          "foreground": "#336791",
+          "fontStyle": "underline"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "boolean": "#A67A18",
+      "variable.readonly": "#996E12",
+      "property.readonly": "#4A6278",
+      "member": "#4A6278",
+      "property.declaration": "#4A6278"
     }
   },
   {
@@ -3204,6 +4506,140 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#DFE6D8",
       "widget.border": "#C6D0BD",
       "widget.shadow": "#00000026"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords (quiet tier)",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#5E6B58"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#5E6B58"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#262A26"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#262A26"
+        }
+      },
+      {
+        "name": "Numbers and language constants",
+        "scope": [
+          "constant.numeric",
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#A16207"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#0F766E"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#6B21C8"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#6B21C8"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#A16207"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#0F766E"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#6B21C8",
+      "property.declaration": "#6B21C8",
+      "property.readonly": "#6B21C8",
+      "variable.readonly": "#A16207"
     }
   },
   {
@@ -3526,6 +4962,140 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#222822",
       "widget.border": "#3A433C",
       "widget.shadow": "#00000026"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords (quiet tier)",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#9CB098"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#9CB098"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E4E8E2"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E4E8E2"
+        }
+      },
+      {
+        "name": "Numbers and language constants",
+        "scope": [
+          "constant.numeric",
+          "constant.language"
+        ],
+        "settings": {
+          "foreground": "#E6B84A"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#4EC9B0"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#A78BFA"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#A78BFA"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#D4A853"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#4EC9B0"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#A78BFA",
+      "property.declaration": "#A78BFA",
+      "property.readonly": "#A78BFA",
+      "variable.readonly": "#E6B84A"
     }
   },
   {
@@ -3847,6 +5417,145 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1C2128",
       "widget.border": "#30363D",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Nil and null literals",
+        "scope": [
+          "constant.language.nil",
+          "constant.language.null",
+          "constant.language.undefined",
+          "source.go constant.language"
+        ],
+        "settings": {
+          "foreground": "#9CB5A8"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#C4A4B8"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "variable.other.member",
+          "variable.other.member.go",
+          "variable.other.field.go",
+          "meta.field.go",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E89870"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E89870",
+      "property.declaration": "#E89870",
+      "property.readonly": "#E89870",
+      "variable.readonly": "#9CB5A8"
     }
   },
   {
@@ -4168,6 +5877,145 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1C2128",
       "widget.border": "#30363D",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Nil and null literals",
+        "scope": [
+          "constant.language.nil",
+          "constant.language.null",
+          "constant.language.undefined",
+          "source.go constant.language"
+        ],
+        "settings": {
+          "foreground": "#9CB5A8"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#C4A4B8"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "variable.other.member",
+          "variable.other.member.go",
+          "variable.other.field.go",
+          "meta.field.go",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E89870"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E89870",
+      "property.declaration": "#E89870",
+      "property.readonly": "#E89870",
+      "variable.readonly": "#9CB5A8"
     }
   },
   {
@@ -4489,6 +6337,145 @@ export const DIRECTIONS = [
       "welcomePage.tileHoverBackground": "#1C2128",
       "widget.border": "#30363D",
       "widget.shadow": "#00000066"
+    },
+    "tokenOverrides": [
+      {
+        "name": "Keywords",
+        "scope": [
+          "keyword",
+          "keyword.package",
+          "keyword.import",
+          "keyword.function",
+          "keyword.type",
+          "keyword.other",
+          "keyword.other.sql",
+          "keyword.other.DML.sql",
+          "keyword.other.DDL.sql",
+          "storage.type",
+          "storage.modifier"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      },
+      {
+        "name": "Operators and punctuation",
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.sql",
+          "punctuation"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Tables and classes",
+        "scope": [
+          "entity.name.table.sql",
+          "entity.name.class"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Variables, columns, parameters",
+        "scope": [
+          "variable",
+          "variable.other.object",
+          "variable.parameter",
+          "variable.parameter.sql",
+          "variable.other.sql",
+          "meta.column.sql",
+          "variable.other.column.sql",
+          "support.variable"
+        ],
+        "settings": {
+          "foreground": "#E6EDF3"
+        }
+      },
+      {
+        "name": "Nil and null literals",
+        "scope": [
+          "constant.language.nil",
+          "constant.language.null",
+          "constant.language.undefined",
+          "source.go constant.language"
+        ],
+        "settings": {
+          "foreground": "#9CB5A8"
+        }
+      },
+      {
+        "name": "Tags (HTML/JSX)",
+        "scope": [
+          "entity.name.tag"
+        ],
+        "settings": {
+          "foreground": "#C4A4B8"
+        }
+      },
+      {
+        "name": "Attributes (HTML/JSX)",
+        "scope": [
+          "entity.other.attribute-name"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Properties and object keys",
+        "scope": [
+          "variable.other.property",
+          "variable.other.object.property",
+          "variable.object.property",
+          "variable.other.member",
+          "variable.other.member.go",
+          "variable.other.field.go",
+          "meta.field.go",
+          "meta.property-name",
+          "meta.object-literal.key",
+          "meta.object-literal.key.js",
+          "meta.object-literal.key.jsx",
+          "meta.object-literal.key.ts",
+          "meta.object-literal.key.tsx",
+          "meta.definition.property",
+          "support.type.property-name",
+          "support.type.property-name.json",
+          "support.type.property-name.ts",
+          "support.type.property-name.tsx"
+        ],
+        "settings": {
+          "foreground": "#E89870"
+        }
+      },
+      {
+        "name": "Markdown code",
+        "scope": [
+          "markup.inline.raw",
+          "markup.fenced_code.block"
+        ],
+        "settings": {
+          "foreground": "#FFA588"
+        }
+      },
+      {
+        "name": "Markdown link",
+        "scope": [
+          "markup.underline.link"
+        ],
+        "settings": {
+          "foreground": "#7688B8"
+        }
+      }
+    ],
+    "semanticOverrides": {
+      "member": "#E89870",
+      "property.declaration": "#E89870",
+      "property.readonly": "#E89870",
+      "variable.readonly": "#9CB5A8"
     }
   }
 ];

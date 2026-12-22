@@ -58,6 +58,8 @@
  * @property {string} [selfKeyword]
  */
 
+/** @typedef {{ name: string, scope: string | string[], settings: Record<string, string> }} TokenRule */
+
 /**
  * @typedef {object} DirectionSpec
  * @property {string} id
@@ -69,6 +71,8 @@
  * @property {DirectionAccents} accents
  * @property {DirectionSyntax} syntax
  * @property {Record<string, string>} [workbenchOverrides]
+ * @property {TokenRule[]} [tokenOverrides] Rules appended after the generated ones, so they win for the same scope
+ * @property {Record<string, any>} [semanticOverrides] Semantic rules set on top of the generated ones
  * @property {string[]} [bracketColors] Up to 6 bracket highlight colors
  */
 

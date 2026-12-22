@@ -18,7 +18,7 @@ export function buildPreviewTokenColors(direction) {
   const lifetime = s.lifetime ?? s.number;
   const selfKeyword = s.selfKeyword ?? s.keyword;
 
-  return [
+  const rules = [
     {
       name: "Comments",
       scope: ["comment", "punctuation.definition.comment"],
@@ -307,6 +307,7 @@ export function buildPreviewTokenColors(direction) {
       Object.entries(rule.settings).filter(([, v]) => v !== undefined),
     ),
   }));
+  return [...rules, ...(direction.tokenOverrides ?? [])];
 }
 
 /**
@@ -366,5 +367,6 @@ export function buildPreviewSemanticTokens(direction) {
     "variable.builtin": selfKeyword,
     "function.builtin": s.function,
     "method.declaration": { foreground: s.function, fontStyle: "bold" },
+    ...direction.semanticOverrides,
   };
 }
