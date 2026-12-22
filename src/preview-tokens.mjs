@@ -43,12 +43,19 @@ export function buildPreviewTokenColors(direction) {
     },
     {
       name: "Types",
-      scope: ["entity.name.type", "support.type", "support.type.sql"],
+      scope: ["entity.name.type", "support.type", "support.type.sql", "storage.type.sql"],
       settings: { foreground: s.type },
     },
     {
       name: "Tables",
-      scope: ["entity.name.table.sql", "entity.name.class"],
+      // In SQL, double quotes hold names ("Order"), not text.
+      scope: [
+        "entity.name.table.sql",
+        "entity.name.class",
+        "string.quoted.double.sql",
+        "constant.other.table-name.sql",
+        "constant.other.database-name.sql",
+      ],
       settings: { foreground: s.table },
     },
     {
@@ -69,7 +76,7 @@ export function buildPreviewTokenColors(direction) {
     },
     {
       name: "Strings",
-      scope: ["string", "string.quoted.single.sql", "string.quoted.double.sql"],
+      scope: ["string", "string.quoted.single.sql"],
       settings: { foreground: s.string },
     },
     {

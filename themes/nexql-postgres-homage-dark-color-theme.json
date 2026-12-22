@@ -473,15 +473,19 @@
     "statusBarItem.warningForeground": "#0A1118",
     "symbolIcon.arrayForeground": "#EDE8DF",
     "symbolIcon.booleanForeground": "#D9A032",
+    "symbolIcon.classForeground": "#5A9FD4",
     "symbolIcon.colorForeground": "#8A9DB0",
     "symbolIcon.constantForeground": "#F0C05A",
     "symbolIcon.constructorForeground": "#6BB3E8",
+    "symbolIcon.enumeratorForeground": "#5A9FD4",
     "symbolIcon.enumeratorMemberForeground": "#F0C05A",
     "symbolIcon.eventForeground": "#6BB3E8",
     "symbolIcon.fieldForeground": "#EDE8DF",
     "symbolIcon.fileForeground": "#EDE8DF",
     "symbolIcon.folderForeground": "#8A9DB0",
     "symbolIcon.functionForeground": "#6BB3E8",
+    "symbolIcon.interfaceForeground": "#5A9FD4",
+    "symbolIcon.keyForeground": "#5A9FD4",
     "symbolIcon.keywordForeground": "#8CB4D9",
     "symbolIcon.methodForeground": "#6BB3E8",
     "symbolIcon.moduleForeground": "#8CB4D9",
@@ -494,7 +498,9 @@
     "symbolIcon.referenceForeground": "#8A9DB0",
     "symbolIcon.snippetForeground": "#8A9DB0",
     "symbolIcon.stringForeground": "#E5B04A",
+    "symbolIcon.structForeground": "#5A9FD4",
     "symbolIcon.textForeground": "#EDE8DF",
+    "symbolIcon.typeParameterForeground": "#5A9FD4",
     "symbolIcon.unitForeground": "#D9A032",
     "symbolIcon.variableForeground": "#EDE8DF",
     "tab.activeBackground": "#0E1620",
@@ -623,17 +629,25 @@
       "scope": [
         "entity.name.type",
         "support.type",
-        "support.type.sql"
+        "support.type.sql",
+        "storage.type.sql"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Tables",
       "scope": [
         "entity.name.table.sql",
-        "entity.name.class"
+        "entity.name.class",
+        "string.quoted.double.sql",
+        "constant.other.table-name.sql",
+        "constant.other.database-name.sql"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Columns and variables",
@@ -663,8 +677,7 @@
       "name": "Strings",
       "scope": [
         "string",
-        "string.quoted.single.sql",
-        "string.quoted.double.sql"
+        "string.quoted.single.sql"
       ],
       "settings": {
         "foreground": "#E5B04A"
@@ -706,7 +719,9 @@
       "scope": [
         "support.type.property-name.json"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Decorators",
@@ -714,7 +729,9 @@
         "meta.decorator",
         "punctuation.decorator"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Template literals",
@@ -742,7 +759,9 @@
         "entity.other.attribute-name.class.css",
         "entity.other.attribute-name.id.css"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Regex",
@@ -760,7 +779,9 @@
       "scope": [
         "entity.name.tag.yaml"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Preprocessor directives",
@@ -864,7 +885,9 @@
         "entity.name.namespace",
         "entity.name.scope-resolution"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Inherited class",
@@ -872,6 +895,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
+        "foreground": "#5A9FD4",
         "fontStyle": "italic"
       }
     },
@@ -893,7 +917,9 @@
         "support.other",
         "support.constant.property-value"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Annotations",
@@ -902,7 +928,9 @@
         "storage.type.annotation",
         "punctuation.definition.annotation"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "Accessor / separator punctuation",
@@ -963,7 +991,9 @@
         "entity.name.tag.jsx",
         "entity.name.tag.tsx"
       ],
-      "settings": {}
+      "settings": {
+        "foreground": "#5A9FD4"
+      }
     },
     {
       "name": "CSS properties",
@@ -1016,6 +1046,7 @@
         "punctuation.definition.italic"
       ],
       "settings": {
+        "foreground": "#5A9FD4",
         "fontStyle": "italic"
       }
     },
@@ -1194,7 +1225,6 @@
       "scope": [
         "string",
         "string.quoted.single.sql",
-        "string.quoted.double.sql",
         "string.quoted",
         "string.template"
       ],
@@ -1261,6 +1291,11 @@
     "keyword": "#8CB4D9",
     "function": "#6BB3E8",
     "method": "#6BB3E8",
+    "class": "#5A9FD4",
+    "type": "#5A9FD4",
+    "struct": "#5A9FD4",
+    "interface": "#5A9FD4",
+    "enum": "#5A9FD4",
     "parameter": "#8A9DB0",
     "variable": "#EDE8DF",
     "property": "#EDE8DF",
@@ -1277,9 +1312,11 @@
       "fontStyle": "bold"
     },
     "class.declaration": {
+      "foreground": "#5A9FD4",
       "fontStyle": "bold"
     },
     "variable.static": "#EDE8DF",
+    "type.defaultLibrary": "#5A9FD4",
     "function.defaultLibrary": "#6BB3E8",
     "variable.defaultLibrary": "#EDE8DF",
     "*.deprecated": {
@@ -1292,14 +1329,20 @@
       "fontStyle": "italic"
     },
     "*.abstract": {
+      "foreground": "#5A9FD4",
       "fontStyle": "italic"
     },
     "label": "#8CB4D9",
+    "typeParameter": "#5A9FD4",
     "regexp": "#E5B04A",
     "event": "#6BB3E8",
+    "namespace": "#5A9FD4",
     "enumMember": "#F0C05A",
+    "decorator": "#5A9FD4",
     "macro": "#8CB4D9",
     "selfParameter": "#8CB4D9",
+    "builtinType": "#5A9FD4",
+    "typeAlias": "#5A9FD4",
     "variable.builtin": "#8CB4D9",
     "function.builtin": "#6BB3E8",
     "method.declaration": {
