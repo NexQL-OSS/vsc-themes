@@ -27,6 +27,10 @@ Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/item
     <td align="center"><img src="docs/screenshots/sentinel-prod.png" alt="A SQL file in NexQL Sentinel Prod" width="420" /><br />NexQL Sentinel Prod</td>
     <td align="center"><img src="docs/screenshots/contrast-dark.png" alt="A SQL file in NexQL Contrast Dark" width="420" /><br />NexQL Contrast Dark</td>
   </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/colorblind-dark.png" alt="A SQL file in NexQL Colorblind Dark" width="420" /><br />NexQL Colorblind Dark</td>
+    <td align="center"><img src="docs/screenshots/colorblind-light.png" alt="A SQL file in NexQL Colorblind Light" width="420" /><br />NexQL Colorblind Light</td>
+  </tr>
 </table>
 
 ## Philosophy
