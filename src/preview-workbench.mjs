@@ -117,7 +117,7 @@ export function buildPreviewWorkbench(direction) {
     "list.focusBackground": a.listActive,
     "list.focusForeground": a.listActiveFg,
     "list.focusOutline": alphaColor(a.focus, 0.5, a.focus),
-    "list.focusHighlightForeground": alphaColor(a.focus, 0.75, a.focus),
+    "list.focusHighlightForeground": selectedAccent,
     "list.highlightForeground": accentText,
     "list.errorForeground": a.error,
     "list.warningForeground": a.warning,
@@ -268,7 +268,7 @@ export function buildPreviewWorkbench(direction) {
     "quickInput.foreground": s.fg1,
     "quickInputList.focusBackground": a.listActive,
     "quickInputList.focusForeground": a.listActiveFg,
-    "quickInputList.focusIconForeground": alphaColor(a.focus, 0.75, a.focus),
+    "quickInputList.focusIconForeground": selectedAccent,
 
     "menu.background": s.bg2,
     "menu.foreground": s.fg1,

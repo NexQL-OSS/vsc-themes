@@ -124,6 +124,12 @@ export function measureContrast(theme) {
   add("activity bar icon", c["activityBar.foreground"], c["activityBar.background"], 3);
   add("inactive activity bar icon", c["activityBar.inactiveForeground"], c["activityBar.background"], 3);
   add("highlighted match", c["list.highlightForeground"], c["sideBar.background"], 4.5);
+  add(
+    "highlighted match in selected row",
+    c["list.focusHighlightForeground"],
+    over(c["quickInputList.focusBackground"], c["quickInput.background"]),
+    4.5,
+  );
   add("error text", c.errorForeground, c["sideBar.background"], 4.5);
   return out;
 }
