@@ -146,15 +146,15 @@ Every build checks each theme:
 - Redacted hides strings and numbers on purpose, so those are exempt.
 - No two themes look nearly the same, except Mute Dark, OLED Dark and the Sentinel themes, which share a palette.
 
-What you can count on from 1.0:
+What you can count on from 0.3:
 
 - **Theme ids never change.** Your selected theme and your overrides keep working when you update.
-- **A theme is only removed in a major version,** and only after an earlier release has announced it.
-- **Colors may be corrected in minor versions,** for example to make text easier to read.
+- **A theme is only removed after an earlier release has announced it.**
+- **Colors may be corrected in any release,** for example to make text easier to read.
 
-### Removed in 1.0
+### Removed in 0.3
 
-Version 1.0 removed 14 themes. If you used one, VS Code switches to its default theme after the update. To get the closest NexQL theme, put the line for your old theme in `settings.json`:
+Version 0.3.0 removed 14 themes. If you used one, VS Code switches to its default theme after the update. To get the closest NexQL theme, put the line for your old theme in `settings.json`:
 
 | Theme | Closest theme now | Line for `settings.json` |
 | --- | --- | --- |

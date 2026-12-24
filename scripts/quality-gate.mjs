@@ -58,7 +58,8 @@ function checkGeneratedFiles() {
 
 function checkIds() {
   const lock = JSON.parse(read("src/theme-ids.lock.json"));
-  const major = Number(pkg.version.split(".")[0]);
+  const [major, minor] = pkg.version.split(".").map(Number);
+  const beforeRemoval = major === 0 && minor < 3;
   const byId = new Map(contributed.map((t) => [t.id, t]));
   if (byId.size !== contributed.length) errors.push("Two themes share an id.");
   for (const [id, entry] of Object.entries(lock)) {
@@ -66,7 +67,7 @@ function checkIds() {
     if (!theme) {
       const retired = RETIRED_THEMES.some((r) => r.id === id);
       if (!retired) errors.push(`Theme id "${id}" is gone. Ids are saved in user settings and never change.`);
-      else if (major < 1) errors.push(`Theme id "${id}" may only be removed in a major version.`);
+      else if (beforeRemoval) errors.push(`Theme id "${id}" may only be removed from 0.3.0 on.`);
     } else if (theme.path !== entry.path || theme.uiTheme !== entry.uiTheme) {
       errors.push(`Theme "${id}" must keep path ${entry.path} and uiTheme ${entry.uiTheme}.`);
     }

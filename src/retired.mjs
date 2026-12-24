@@ -1,5 +1,5 @@
 /**
- * Themes removed in a major version, each with the closest theme that stays.
+ * Themes removed in 0.3.0, each with the closest theme that stays.
  * Both fields are the ids VS Code saves in user settings. Desktop reads this
  * list too, so keep the export stable.
  *

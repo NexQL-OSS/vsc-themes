@@ -2,7 +2,7 @@
   "name": "nexql-themes",
   "displayName": "NexQL Themes",
   "description": "27 NexQL color themes for SQL and everyday code: dark, light, high contrast, colorblind-friendly and production/staging/development sets.",
-  "version": "1.0.0",
+  "version": "0.3.0",
   "publisher": "ric-v",
   "repository": {
     "type": "git",

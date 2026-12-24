@@ -4,7 +4,7 @@ All notable changes to NexQL Themes are documented in this file.
 
 ## Unreleased
 
-## 1.0.0
+## 0.3.0
 
 **14 themes were removed.** If you used one, VS Code switches to its default theme after the update. Put the line for your old theme in `settings.json` to get the closest one:
 
@@ -25,46 +25,22 @@ All notable changes to NexQL Themes are documented in this file.
 | NexQL Harvest | NexQL Ember Dark | `"workbench.colorTheme": "NexQL Ember Dark"` |
 | NexQL Bloom | NexQL Drift Day | `"workbench.colorTheme": "NexQL Drift Day"` |
 
+### New
+
+- **Colorblind themes, as a preview:** NexQL Colorblind Dark and NexQL Colorblind Light. Diffs, errors, tests and environment colors use blue, orange and yellow instead of relying on red against green.
+- **Colors for the NexQL extension:** its accent, ribbon, mode and environment colors (`nexql.*` and `postgres.env*`) now match the active theme. Earlier versions never published these colors.
+- SQL data types have their own color instead of sharing the keyword color, and quoted identifiers such as `"Order"` and dotted names such as `o.total` no longer look like strings. In Redacted they are no longer hidden. MySQL files that use double quotes for text show that text in the identifier color.
+
 ### Changes
 
-- **New, as a preview:** NexQL Colorblind Dark and NexQL Colorblind Light. Diffs, errors, tests and environment colors use blue, orange and yellow instead of relying on red against green.
-- All 27 themes meet one contrast standard, checked on every build: text at 4.5:1, comments and line numbers at 3:1, and code in the two Contrast themes at 7:1. Redacted still hides strings and numbers by design. Ember Day, Drift Day, Claudy Day and Postgres Homage Day change the most.
+- All 27 themes meet one contrast standard, checked on every build: text at 4.5:1, comments and line numbers at 3:1, and code and comments in the two Contrast themes at 7:1. Redacted still hides strings and numbers by design. Ember Day, Drift Day, Claudy Day and Postgres Homage Day change the most.
 - Contrast Light uses a darker blue for keywords, buttons and focus.
 - Sentinel themes color the title and activity bars as well as the status bar, and production, staging and development are easier to tell apart. In the light set, development is now blue instead of green, like the dark set.
-- Agent, inline edit and chat views use theme colors, and every theme now colors the same parts of VS Code.
-- Theme ids are permanent. The README says what you can count on when you update.
-
-## 0.2.0
-
-- Every theme now has a permanent id. Your selected theme and per-theme overrides carry over.
-- Themes now set the NexQL extension's accent, ribbon, mode and environment colors (`nexql.*` and `postgres.env*`), so its UI matches the active theme. Earlier versions never published these colors.
-- SQL data types have their own color instead of sharing the keyword color, and quoted identifiers such as `"Order"` and dotted names such as `o.total` no longer look like strings. In Redacted they are no longer hidden. MySQL files that use double quotes for text show that text in the identifier color.
-- More readable text in Ember Day, Drift Day, Zen, Redacted, Sage Day, Focus, Paper White, Claudy Day, Break of Dawn and Postgres Homage Dark. Ember Day and Drift Day change the most. Both Contrast themes now meet 7:1 for SQL colors and comments.
-- Code blocks, links and usage gauges now use theme colors in all themes.
+- Code blocks, links, usage gauges, agent, inline edit and chat views use theme colors, and every theme now colors the same parts of VS Code.
+- Every theme has a permanent id. Your selected theme and per-theme overrides carry over, except for the removed themes. The README says what you can count on when you update.
 - Smaller download: source and build files are no longer included.
-- The README now lists all 39 themes and says plainly that Redacted is not a security feature.
+- The README lists all themes and says plainly that Redacted is not a security feature.
 - The themes website moved to <https://nexql.astrx.dev/themes>. The old address redirects there.
-
-### Leaving in 1.0
-
-These 14 themes will be removed in 1.0.0:
-
-| Theme | Closest theme that stays |
-| --- | --- |
-| NexQL First Light | NexQL Ember Day |
-| NexQL High Noon | NexQL Paper White |
-| NexQL Golden Hour | NexQL Ember Dark |
-| NexQL Midnight Oil | NexQL Zen |
-| NexQL Spectrum | NexQL Drift Dark |
-| NexQL Rustacean | NexQL Ember Dark |
-| NexQL Pythonic | NexQL Sage at Night |
-| NexQL Webflow | NexQL Postgres Homage Dark |
-| NexQL Data Pipeline | NexQL Zen |
-| NexQL Audit Trail | NexQL Focus |
-| NexQL Aurora | NexQL Sage at Night |
-| NexQL Solstice | NexQL Claudy Night |
-| NexQL Harvest | NexQL Ember Dark |
-| NexQL Bloom | NexQL Drift Day |
 
 ## 0.1.1
 
