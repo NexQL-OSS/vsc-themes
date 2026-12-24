@@ -19,7 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write # tag and GitHub Release
-      id-token: write # sign in to both registries without stored tokens
     steps:
       - uses: actions/checkout@v4
         with:
@@ -79,19 +78,24 @@ jobs:
           path: '*.vsix'
           retention-days: 90
 
+      # The saved Marketplace token stops working on 2027-01-27: set up trusted
+      # publishing for this workflow (vsce --oidc) before then.
       # --skip-duplicate lets a re-run finish a release that reached only one registry.
       - name: Publish to VS Code Marketplace
         if: steps.version.outputs.skip != 'true'
+        env:
+          VSCE_PAT: ${{ secrets.VSCE_PAT }}
         run: |
-          npx -y "@vscode/vsce@${VSCE_VERSION}" publish --oidc \
+          npx -y "@vscode/vsce@${VSCE_VERSION}" publish \
             --packagePath "${{ steps.version.outputs.vsix_file }}" \
             --skip-duplicate
 
       - name: Publish to Open VSX Registry
         if: steps.version.outputs.skip != 'true'
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
         run: |
           npx -y "ovsx@${OVSX_VERSION}" publish "${{ steps.version.outputs.vsix_file }}" \
-            --trusted-publishing \
             --skip-duplicate
 
       - name: Create GitHub Release
